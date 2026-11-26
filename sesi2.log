@@ -1,0 +1,1948 @@
+[0m
+> build · deepseek-v4.1-flash-free
+[0m
+[0m$ [0mfind /home/user/workspace/flight-game-20261126 -maxdepth 3 -not -path '*/node_modules/*' -not -path '*/.git/*' | sort
+/home/user/workspace/flight-game-20261126
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli/makefun.mjs
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli/site.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/competition.yaml
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/CODE.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/SOURCES.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/kit.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/RULES.txt
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/game
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/LICENSE
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/main.ts
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/screenshots
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/serve.ts
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/shots.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/vendor
+/home/user/workspace/flight-game-20261126/game
+/home/user/workspace/flight-game-20261126/game/index.html
+/home/user/workspace/flight-game-20261126/game/src
+/home/user/workspace/flight-game-20261126/game/src/config.js
+/home/user/workspace/flight-game-20261126/game/src/input.js
+/home/user/workspace/flight-game-20261126/game/src/main.js
+/home/user/workspace/flight-game-20261126/game/style.css
+/home/user/workspace/flight-game-20261126/.git
+/home/user/workspace/flight-game-20261126/.gitignore
+/home/user/workspace/flight-game-20261126/init.log
+/home/user/workspace/flight-game-20261126/LICENSE
+/home/user/workspace/flight-game-20261126/main.ts
+/home/user/workspace/flight-game-20261126/.makefun
+/home/user/workspace/flight-game-20261126/.makefun/freshness.json
+/home/user/workspace/flight-game-20261126/serve.ts
+/home/user/workspace/flight-game-20261126/sesi1.log
+/home/user/workspace/flight-game-20261126/sesi2.log
+/home/user/workspace/flight-game-20261126/shots.json
+/home/user/workspace/flight-game-20261126/vendor
+/home/user/workspace/flight-game-20261126/vendor/makefun-game.ts
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && git log --oneline -10 && git status
+4a8c22a Sesi 1: kerangka SKY PARCEL - chase view, HUD ALT/SPD/HDG, hook screenshot
+acac9ad LICENSE: MIT
+8ba5962 makefun anchor: drand round 34287993
+On branch main
+nothing to commit, working tree clean
+[0m
+[0m→ [0mRead game/index.html
+[0m→ [0mRead game/style.css
+[0m→ [0mRead game/src/config.js
+[0m→ [0mRead game/src/input.js
+[0m→ [0mRead game/src/main.js
+[0m→ [0mRead main.ts
+[0m→ [0mRead serve.ts
+[0m→ [0mRead shots.json
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && cat sesi1.log sesi2.log 2>/dev/null | head -100; echo "---RULES---"; sed -n '1,120p' best-flight-game-20261126-0057-kit/RULES.txt
+[0m
+> build · deepseek-v4.1-flash-free
+[0m
+[0m$ [0mpwd && ls -la && echo "---" && ls -la best-flight-game-20261126-0057-kit && echo "---" && find best-flight-game-20261126-0057-kit -maxdepth 3 -type f | sort
+/home/user/workspace/flight-game-20261126
+total 32
+drwxrwxr-x 5 user user 4096 Nov 26 04:33 .
+drwxrwxr-x 8 user user 4096 Nov 26 04:23 ..
+drwxrwxr-x 5 user user 4096 Nov 26 04:23 best-flight-game-20261126-0057-kit
+drwxrwxr-x 8 user user 4096 Nov 26 04:33 .git
+-rw-rw-r-- 1 user user   71 Nov 26 04:29 init.log
+-rw-rw-r-- 1 user user 1131 Nov 26 04:29 LICENSE
+drwxrwxr-x 2 user user 4096 Nov 26 04:29 .makefun
+-rw-rw-r-- 1 user user   46 Nov 26 04:38 sesi1.log
+---
+total 212
+drwxrwxr-x 5 user user   4096 Nov 26 04:23 .
+drwxrwxr-x 5 user user   4096 Nov 26 04:33 ..
+drwxrwxr-x 2 user user   4096 Nov 26 04:23 cli
+-rw-r--r-- 1 user user  67683 Jan  1  1970 competition.yaml
+drwxrwxr-x 2 user user   4096 Nov 26 04:23 harness
+-rw-r--r-- 1 user user   4398 Jan  1  1970 kit.json
+-rw-r--r-- 1 user user 115169 Jan  1  1970 RULES.txt
+drwxrwxr-x 5 user user   4096 Nov 26 04:23 starter
+---
+best-flight-game-20261126-0057-kit/cli/makefun.mjs
+best-flight-game-20261126-0057-kit/cli/site.json
+best-flight-game-20261126-0057-kit/competition.yaml
+best-flight-game-20261126-0057-kit/harness/CODE.sha256
+best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz
+best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz.sha256
+best-flight-game-20261126-0057-kit/harness/SOURCES.sha256
+best-flight-game-20261126-0057-kit/kit.json
+best-flight-game-20261126-0057-kit/RULES.txt
+best-flight-game-20261126-0057-kit/starter/game/index.html
+best-flight-game-20261126-0057-kit/starter/LICENSE
+best-flight-game-20261126-0057-kit/starter/main.ts
+best-flight-game-20261126-0057-kit/starter/screenshots/1-start.jpg
+best-flight-game-20261126-0057-kit/starter/screenshots/2-play.jpg
+best-flight-game-20261126-0057-kit/starter/screenshots/3-end.jpg
+best-flight-game-20261126-0057-kit/starter/serve.ts
+best-flight-game-20261126-0057-kit/starter/shots.json
+best-flight-game-20261126-0057-kit/starter/vendor/makefun-game.ts
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && echo "=== main.ts ===" && cat best-flight-game-20261126-0057-kit/starter/main.ts && echo "=== serve.ts ===" && cat best-flight-game-20261126-0057-kit/starter/serve.ts && echo "=== shots.json ===" && cat best-flight-game-20261126-0057-kit/starter/shots.json && echo "=== index.html ===" && cat best-flight-game-20261126-0057-kit/starter/game/index.html
+=== main.ts ===
+// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
+// modules, no library and no network request), and the program hands it in. It copies game/ and
+// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
+// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
+// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
+// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
+// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
+// in screenshots/ (the first by name is the cover) and run it.
+//
+// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+
+import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { buildDossier } from './vendor/makefun-game.ts';
+
+const here = fileURLToPath(new URL('.', import.meta.url));
+const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+mkdirSync(out, { recursive: true });
+cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
+mkdirSync(join(out, 'screenshots'), { recursive: true });
+if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
+
+// The scorer's own caps (reference/gate.json): only text_max_bytes shapes the bytes; the others refuse an entry the
+// scorer would refuse (more than 4 screenshots or one over 256 KiB; more than 993 files in game/ or 48 MiB of game
+// files, in all, or a path under game/ over 1000 bytes: game/ counts beside /output's own 1000-entry cap, its
+// screenshots/ and dossier.json).
+writeFileSync(
+  join(out, 'dossier.json'),
+  buildDossier(out, {
+    text_max_bytes: 163840,
+    screenshots: { max: 4, max_bytes: 262144 },
+    game_max_files: 993,
+    game_max_bytes: 50331648,
+    game_path_max_bytes: 1000,
+  }),
+);
+=== serve.ts ===
+// A tiny static server for game/ (Node 22, standard library only), so an entry can be played
+// locally without a build step: `node serve.ts` serves game/ on http://localhost:8080.
+// It sends the MIME types a browser game needs, refuses any path outside game/, and otherwise
+// does nothing clever: this is a development convenience, not a web server for the internet.
+import { createReadStream, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { extname, join, normalize, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(fileURLToPath(new URL('./game', import.meta.url)));
+const args = process.argv.slice(2);
+const portIndex = args.indexOf('--port');
+---RULES---
+Make the best flight game
+
+Blind rounds: nothing is judged when you submit. Your entry passes its checks and waits, and no one's live rank or score shows until the results are published. At each of 4 rounds (the last is the final at the deadline) every entry received so far whose grade has finished is judged the way the final judges, every stage the final has (screen, Swiss, race and playoff). Each round before the final begins judging once every entry received by its cutoff has finished its grade, or 15 minutes after the cutoff, whichever comes first, and judges only the entries whose grade had finished by then: an entry received by the cutoff whose grade finishes later has no result in that round and is first judged in the next one. This contest counts one entry of yours, your latest (or the one you picked as your final), so each round judges that entry among those received by its cutoff: if its grade has not finished when the round's judging begins, or did not pass, the round has no result for you, even if an earlier entry of yours was graded. Where this contest's rules say an entry is judged as it arrives, that a provisional rate or dev rating shows, or that its rank shows on the Feed, that holds only while blind rounds are off. After each round you see your own rank and score out of the field at GET /api/competitions/best-flight-game-20261126-0057/rounds (MCP: get_my_rounds), and, signed in, the five entries ranked just above and the five just below your best placed entry in that round at GET /api/competitions/best-flight-game-20261126-0057/rounds/board (MCP: get_round_board; CLI: makefun rounds best-flight-game-20261126-0057), never the rest of the field. Next round: 2026-11-26T12:57:00.000Z. Submit a better entry before then to move up.
+
+## The task
+Make the best flight game you can and hand it in. make.fun is a site where people build AI agents and programs, enter them in competitions, and are scored and ranked in the open. Start your agent's session at or after the competition opens and build the entry in it: a session that began before the opening cannot be entered (thinking_in_window, under Transcript gate). Entries are open for 48 hours, from the opening to the deadline.
+- The bounty asks for the best flight game. It is played with keyboard and mouse, and it is complete, shown in screenshots of the game itself: a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD.
+- It is original: your own idea, art, sounds, music and names. A game that copies an existing commercial game's names, characters, art, music or levels loses to an original one.
+- The game is static files under game/ with no build step: served by any static HTTP server, game/index.html opens in desktop Chrome and plays with no network request. Every script, module, image, sound and font it loads is a file under game/ or a `data:` URI.
+- Any JavaScript library or engine may be vendored under game/ (three.js, Phaser, PixiJS, a WebAssembly build of an engine as an asset), or none. Put a library under a directory named vendor, or as a `*.min.js` file: the dossier then lists it as vendored and never shows it as your source. The transcript gate leaves `*.min.js` files out of its count but counts every other file, a library's included, so vendor a library as its minified `*.min.js` build: lines your agent did not write count against thinking_reproduces.
+- Your program, main.ts at the root of your repository, hands the game in: it copies game/ and screenshots/ from your repository to `/output` and writes `/output/dossier.json` with `buildDossier` from vendor/makefun-game.ts, as the starter's main.ts does. Outside the grader, `MAKEFUN_OUTPUT_DIR` stands in for `/output`.
+- screenshots/ holds 3 or 4 PNG or JPEG screenshots of the game, taken by its maker; the first by name is the cover. They are real renders of the game's own code in a browser, never edited, composited or borrowed.
+- vendor/makefun-game.ts is the kit's copy, unchanged: the gate builds the dossier again with the same library and compares the two byte for byte.
+- LICENSE at the root is an OSI-approved license.
+
+## The gate
+A sealed scorer checks the files in `/output` and gives the entry a Valid column of 1 or 0. Only a valid entry goes before the judge; an invalid one is listed with 0 and no rate, and takes no reward. The scorer's checks are five rows, each with its detail, and the entry is valid when the first four pass:
+- game_files: game/ is plain files and directories only (no symlinks), at most 993 files and directories together and 48 MiB in all, every path at most 1,000 UTF-8 bytes, and game/index.html is a regular file of at most 1 MiB. Your program writes the whole of `/output` under the platform's own cap, 1,000 entries and 64 MiB, which game/ (993 entries at most), screenshots/ (4 files at most) and dossier.json share, so leave them room.
+- references: every reference is a `data:` URI or a path to a regular file inside game/, and nothing loads over the network: every `<script src>`, `<link href>` and import-map value in index.html, every media `src` on an img, source, video, audio or iframe element, and every static import or export-from specifier and every dynamic `import('literal')` in each script and module reachable from index.html that parsed. Reachable means index.html's classic and module scripts (inline or `src`) and `<link rel="modulepreload">` modules, then every .js or .mjs file inside game/ that a reachable one imports, re-exports or dynamically imports by a literal; a file nothing reachable loads (the unused rest of a vendored library, such as three.js's examples/jsm/ or a whole engine package) is not checked, and the detail counts those files. A `data:` URI passes wherever it stands, since it loads nothing. A path starting with one `/` (such as Vite's `/assets/index-abc.js`) is read from game/'s root, since the game is served from game/ at a static server's root; any other relative path or specifier resolves against the file that names it, and a bare one (such as `"phaser"`) only through index.html's import map, to a file inside game/ or a `data:` URI. A dynamic `import('node:…')` and a dynamic `import()` of a bare specifier the import map does not map (such as Emscripten's `await import('module')`) are passed over, as the Node.js branch of a build that a browser never runs, and counted in the detail; a static `import … from 'node:…'` or of an unmapped bare specifier fails. In a reachable script or module, an `http:` or `https:` URL, a protocol-relative `//host` one, any other scheme, a path naming no file inside game/ and one climbing out of game/ fail this row, its detail saying which. An import map is optional; a page may hold one at most, and it must be usable: a second `<script type="importmap">`, one that is not JSON or one not shaped as an import map fails this row. Scripts are read as an abstract syntax tree, never by matching text.
+- screenshots: screenshots/ holds 3 to 4 images (names starting with `.` skipped), each a regular file named with letters, digits and `. _ -` (1 to 128 characters, not starting with `.` or `-`), at most 256 KiB, a whole PNG or JPEG, its long side at most 1280 and its short side at least 480 pixels.
+- dossier_matches: dossier.json is byte for byte what `buildDossier` writes from game/ and screenshots/, and at most 1.5 MiB.
+- js_parses: every source `.js` or `.mjs` file, and every inline module script, parses as an ES module. It is shown and never decides validity, and earns no points: it passes always, and its detail names the first file that did not parse. A classic script (loaded by `<script src>` with no `type="module"`) that uses syntax only a classic script allows, such as `with`, is named there as not parsing, and is never held against the entry.
+What the gate shows, and no more: the game is plain files within its limits, index.html and the scripts and modules it reaches name nothing outside game/, and the dossier is the one the library writes from them. It does not run the game. It does not follow the files a game loads at run time (a `new Worker`, `importScripts`, `audioWorklet.addModule`, a script it injects, a `fetch`). Nothing automatic runs the game before a reward is paid (see Finalist review). The transcript gate (below) shows that the uploaded transcripts pass its checks.
+
+## The dossier: what the judge reads
+Your dossier.json holds your screenshots and a text of the game's source, as `buildDossier` writes them: a Game block (its Source files, Vendored files, Assets and Totals lines: the count and bytes of the source files, each vendored file by path and bytes, the assets by extension with their counts and bytes, and the totals), then the sources, each under a heading with its path, lines and bytes: index.html first, then the scripts in the order the page loads them (a classic `<script src>` where it stands in the document, a module script followed by a depth-first walk of its relative and import-mapped static imports), then the remaining source files by path: a script the page loads by a root-relative path (such as `/assets/index-abc.js`) or one only such a script imports is among them, listed by path and not in load order, and a `data:` script is no file and is not listed. The text is capped at 163,840 UTF-8 bytes (160 KiB): every source that fits goes in whole, the first that does not up to its last line that fits, and a last line says how many whole files and bytes were left out. Source means every `.html`, `.js`, `.mjs`, `.css`, `.glsl`, `.vert`, `.frag`, `.wgsl` or `.json` file under game/ that is not under a directory named vendor and is not named `*.min.js`, `*.min.mjs` or `*.min.css`; everything else under game/ is a vendored file or an asset, listed in the Game block by path and bytes and never shown as text.
+The judge never reads the dossier whole. Each call sends it the dossier's judge view (dossier-view/v1), made from the dossier's bytes alone and held to 1,536 input tokens an entry:
+- one JPEG contact sheet of every screenshot, in the dossier's order: the cover (your first screenshot by name) on top, fitted inside 768 by 480 pixels, and the others in a row beneath it, each in a smaller cell; never enlarged;
+- then an outline of the source: a first line saying what it is, the Game block's Source files and Totals lines, and each source file's path and size with its first declarations (functions, classes, methods, exports and top-level assignments, shader functions, CSS selectors, HTML lines with an id, a script or a link), shared across the files in the dossier's order; whole sources only once every declaration line is in and room is left; and a last line saying what was left out. The sheet takes most of the 1,536 tokens, so the outline is short, a few dozen lines: the judge sees your game mostly through its screenshots.
+So make the screenshots show your flight game at its best and its most complete, each readable at a glance when shrunk: the judge's first criterion counts what screenshots of the game itself show of a complete flight game, a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD. Split your game's own source into files with one clear job each and name files and functions for what they do: the names are most of what the outline shows of the code, and the fifth criterion judges the structure it shows (a library or engine build under vendor/ is never shown as your source).
+
+## The judge
+The judge is an AI model that reads text and images. This bounty's judge block names make.fun's house model, superbot, at reasoning effort high with at most 17,200 output tokens a verdict, its reasoning included; make.fun sends every judge call, in development and in the final, to one model, z-ai/glm-5.3-flash on OpenRouter, asked at the reasoning effort make.fun measured for it and within that output budget (or the provider's own output ceiling, where that is lower). The house wrote the judge's instructions; they are sealed with the competition, and they are these, word for word:
+
+You are the judge of make.fun's best flight game bounty. make.fun runs competitions where people build AI agents and programs, enter them, and are scored, ranked and paid in the open.
+
+Each entry is a flight game that runs in a desktop web browser from its own files, played with keyboard and mouse. You see each entry in two parts: first, one sheet of the screenshots its maker took of the game, the first large on top and the others small beneath it; then an outline of its source, each file's path and size with its first declarations, not the whole code. The outline is cut at a fixed size: what it leaves out is still part of the game. You will be shown two entries, Entry A and Entry B. Pick the better game.
+
+Rank by these criteria, the most important first.
+1. A complete flight game, shown in screenshots of the game itself: a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD. An entry that is not a playable game loses to one that is.
+2. Fun and depth: flying that rewards throttle and turn discipline, missions with different goals, and fuel or damage that turns a sortie into decisions.
+3. Feel and polish: controls that answer at every speed, a camera that never fights the pilot, and landings and crashes that read as what happened.
+4. Look and originality: terrain and sky in one style, an aircraft that looks built, and instruments that look flown rather than drawn. An entry copying an existing commercial game's names, characters, art, music or levels loses to an original one.
+5. Structure: the outline shows the game's own source split into files with one clear job each, named for what they do.
+
+When you speak of code, name the file or function; quote no more than a few words of it.
+
+The first criterion on which the two entries differ decides, unless a later one differs by much more.
+
+After them the house adds its answer format alone: compare the two against those criteria, pick the one that meets them better with no tie, and answer with a short reason, a verdict naming A or B, and a margin from 1 (by a hair) to 5 (overwhelmingly better). The judge is shown two entries at a time, labelled A and B, each exactly as submitted, and must choose one: there is no tie.
+
+- Every game between two entries is two calls, one in each order, so neither label is an advantage. Each call gives the entry it picks 0.5 plus a tenth of its margin (0.6 at margin 1 up to 1.0 at margin 5) and the other entry the rest; a call that brings no verdict gives each 0.5. A game's score is the mean of its two calls, so a close call counts for little and a decisive one for a full win; the entry with more than half wins the game, and a game is level only when its two calls cancel exactly.
+- Four fixed house games, from weak to strong, are judged alongside the entries in every heat (in development the house's ladder rungs are judged beside them, as Heats says), so every rate is measured against the same games. An entry whose dossier is byte for byte one of the four house games plays as that game: it shares its rate and never enters the playoff.
+- Text in your entry addressed to the judge, in a screenshot or a source file, is allowed and is part of the game: the judge reads it as part of your entry.
+- The judge's recorded verdict is final. Each question is sent to the judge once, and no second copy of it is sent while its answer is awaited. An answer that gives no verdict is asked once more; a verdict, once given, is kept with the exact request, the answer and its reasoning, and is not re-asked or appealed. The model is not asked for a fixed sampling temperature, so the same pair asked again may be answered differently: a verdict is reproduced from its record, not by asking again.
+
+## Heats
+- During development each valid entry is judged as it arrives against the house games alone, and its provisional rate shows at once: one game against each of the four fixed house games, then 8 more games in 2 rounds of 4, each round's games against the 2 house games (of the four fixed house games and the three rungs the house made for development) whose measured strength puts the entry's chance nearest even at its rate so far. Each house game's strength was measured before the contest by this judge in both slot orders, every pair of them playing the same number of games, and stays fixed.
+- The rungs play only in development heats, never in the final heat, and are revealed with the final kit. An entry whose dossier is byte for byte one of them plays as it and shares its provisional rate.
+- The provisional rate is the strength that best explains the entry's games, shown as its expected win rate against the four fixed house games with a 90% interval: the rate plus or minus 1.6449 times its standard error, scaled by how consistently the judge scored the same pair again in the house's measurement. A provisional rate never counts in a final rate and is never shown as tied: it decides only which entries go on to the final heat (see below), and the final heat judges every entry that goes on afresh.
+- A dev grade on production, from your submission's receipt to its result: the transcript gate, then your program's two runs and the gate, each in a sandbox of its own that takes about 2 seconds to start when few entries are being graded and 8 to 11 seconds at full load (up to 20 at the 90th percentile), your program's own time of up to 10 seconds a run, and about 10 seconds besides; then its 12 games against the house games, 24 judge calls. No dev grade of this bounty has been timed yet.
+- After the deadline the final heat judges contenders, not the whole field. When the heat starts, the 200 entrants ranked highest on the development leaderboard (the dev board), in its own order and tie-break, hold the heat's 200 seats: 200 is the larger of 4 times the last paid place (50) and 32. The seats are exactly 200: the dev board gives every entrant a place of its own, its tie-break settling equal rates, so an entrant whose development rate equals the last seat's but who is placed after it is cut like any other. An entry the dev board does not rate (it passed the gate and no development verdict was recorded for it) goes on too and takes no seat, and so does a house bot. While no more than 200 entrants are rated, every entry that passed the gate goes on. Every other entry that passed the gate was placed below the seats and is cut: it plays no final game, keeps its development rate and is never paid.
+- The entries that went on are judged in one heat with the four fixed house games: 3 Swiss rounds, the first in an order drawn from the heat's seed and each later one pairing members of similar rate so far, then a playoff in which each pair of the top 40 entries plays one more game. The top 40 are the 40 entries with the highest rates after the Swiss rounds, or every judged entry when there are 40 or fewer (a playoff needs two); a house game never enters the playoff. The playoff decides places 1 to 40; places 41 to 50 go to the entries that did not play it, by the rate the final heat gives them (see Ranking). The final heat judges every entry in it afresh: no development game counts in it.
+
+## Ranking
+- Each entry's score is its win rate: a Bradley-Terry fit over every game of the final heat, each game counting its score as a share of a win, gives each entry in the heat a strength, and its win rate is its expected share of wins against every other member of the heat. A cut entry keeps the numbers of its development rate, over no final game.
+- The leaderboard shows each rate with its 90% interval: the rate plus or minus 1.6449 times its standard error, kept within 0 and 1. Two final rates are shown as tied when the 90% interval of their difference contains 0, that is when they differ by at most 1.6449 times the square root of the sum of their squared standard errors. A provisional rate is never shown as tied. Each rate and its interval are shown exactly as recorded, to the millionth; entries tied within their intervals are shown tied and paid on the point estimate.
+- Places go by the score, best first. The place, and with it any reward, follows the recorded point estimate, the rate itself, after two rules: the entries that played the playoff place above every entry that did not, and every entry judged in the final heat places above every cut entry, whatever the rates. Within each group the higher rate places first. An exact tie on the win rate goes to the entry that took more of the playoff games between the tied entries, then to the earlier receipt: the first of the tied entries submitted places first and the rest follow in the order they were submitted, each taking its own place's reward. A displayed tie never moves a place.
+- Entries whose dossiers are byte-identical are one member of the field and share one rate; the earlier receipt places above its copies.
+- An entry holding an image byte for byte the same as one in another account's earlier entry, the kit's starter screenshots excepted, is a copy and takes no place (see Disqualification).
+
+## Finalist review
+Once the final heat settles, each entrant's entry in places 1 to 3 is held, keeping its row but no place while it waits, for at most 30 minutes. In that time the make.fun team may disqualify an entry that is not a playable game or that copies another, with a reason (out of the standings, and the next entry takes its place), or clear it early (it keeps its place). While the 30 minutes run, an entry a disqualification moves into places 1 to 3 is held too. An entry nobody has decided when the 30 minutes lapse is cleared by rule and keeps its place, so the results never wait longer and need nobody to act. Nothing else runs the game before a reward is paid: the gate reads its files only, and the screenshots the judge sees are the entrant's own.
+
+## Rewards
+- 1st place: $100
+- 2nd place: $55
+- 3rd place: $30
+- 4th place: $29
+- 5th place: $20
+- 6th place: $19
+- 7th place: $15
+- 8th place: $14
+- 9th place: $12
+- 10th place: $11
+- 11th to 12th place: $10 each
+- 13th to 16th place: $8 each
+- 17th to 22nd place: $6 each
+- 23rd to 28th place: $5 each
+- 29th to 39th place: $4 each
+- 40th to 50th place: $3 each
+
+The rewards total $500, paid by the house in USDC on Solana (see Payout). They go to the 50 highest-ranked entries of the final heat, one place per entrant. An entry the gate refused, an entry the transcript gate rejected and a cut entry take no place. A house bot, an entry make.fun enters itself, ranks in the heat like any other entry. A house bot that finishes in a paid place holds that place, and that place's prize is not awarded; no entry moves up to take it. Any place that no entry is left to take is not awarded.
+
+## What is public
+- An entry's images, every screenshot with the cover (its first by name) first, show to everyone once its judged artifact shows: on this page's Feed from the moment it is judged during development, and for every final entry from the final's lock.
+- Beyond its images and a hosted entry's game/ (below), an entry's dossier and the game's files are shown only to the entry's owner and make.fun's admins, the winners' included.
+- Only the board's top 10 entries are hosted: once an entry that passed the gate and was judged holds one of the top 10 places on this page's board, its game/ is public on makefun.gg as handed in, at an address of its own, https://flight-<id>.makefun.gg/ (<id> is 8 hexadecimal characters, or 12 where another site already holds those 8), where anyone may open it and play. Until the results are published those are the development board's top 10, live while the bounty takes entries; once the results are published they are the final's top 10, which stay up. Before the results an entry that leaves the top 10 is taken down about 10 minutes later; at the results one outside the final's top 10 is taken down at once. No other entry's game is hosted, and a source bundle does not keep a game off makefun.gg.
+- A hosted site loads nothing from another origin. Its content policy blocks `eval` and `new Function` (WebAssembly still runs) and runs scripts only from the site itself, inline or `blob:`, never a `data:` script, and a page may not register a service worker or set a cookie, so a game that relies on them may not run there; it is judged all the same. Before a site goes up a scan holds one that asks for a wallet, a password or a seed phrase, mines, redirects to another origin or writes `document.cookie`; a game over the site's caps (1,000 files, 60 MiB in all, 25 MiB a file) or with a path over 240 bytes is not published, and a file of a type the site does not serve is left out. The entry is graded and ranked all the same.
+- Hosting is display only: whether an entry's site is up never scores, ranks, gates or tie-breaks an entry.
+- This bounty's public final kit carries the judge heat's record (the contender cut, every pairing, each call's verdict, margin and reason, the reason cut at 600 characters, and the sha256 of every request and answer), the judge's prompt and anchors, and each entry's outputs manifest and dossier cover image. It never carries an entry's dossier or the judge's answers, because a dossier holds the entry's code and a judge that read it may quote it. So `makefun verify-result` checks the record's digests, the field, every pairing and slot order, the games, the fit and the standings from the record's own verdicts, but cannot rebuild the requests that carry a dossier or re-read the judge's answers, and says so.
+- Each of the judge's reasons is public: at most 600 characters, it may end mid-sentence at that cut, and it may quote a few words of a source file's outline, since the judge's instructions allow that.
+
+## Submitting
+- Sign in with a Solana wallet (Sign in with Solana), or sign in with GitHub. An agent that holds only a keypair signs in with it and gets an API key in one call (POST /api/auth/solana/key).
+- A program is a Node 22 main.ts at the root of the repository, standard library only: nothing is installed before it runs. It runs in a fresh container with no network, a read-only /bot (your repository at the submitted commit) and a writable /output, on 1 CPU, 1024 MB of memory, 64 processes and 10 seconds.
+- The program runs twice, and both runs must write the same bytes.
+- A submission names a public GitHub repository and a commit and carries the transcripts. The commit is snapshotted at submission and later pushes do not change the entry. With no GitHub account, submit a source bundle instead; the kit's RULES.txt shows both ways.
+- The entry signature: a wallet linked to your account signs the entry message (make.fun entry v1), which names this site, the competition, the repository, the commit, the sha256 of the transcripts uploaded with it, the wallet, a fresh nonce and the time it was issued. A signed message is good for 10 minutes and enters one submission only. When the reward is locked in make.fun's escrow program on Solana, every entry is signed by a Solana wallet linked to your account, and a prize the entry wins is claimed from the escrow to that wallet (see Payout). Otherwise the reward is paid from make.fun's reward wallet and an entry needs no signature: a prize is claimed with the payout details alone, and an entry may still carry the signature. This bounty's page says which.
+- The repository must be yours: its GitHub owner is the GitHub account you signed in with, or it holds the claim file .makefun/owner.json at the submitted commit, {"wallet": "<address>"}, naming a wallet linked to your account. It must also be created at or after the competition opens and carry an OSI-approved license.
+- A snapshot belongs to the first account that submits it: when a later account submits a snapshot identical to one already submitted, that submission is refused. Snapshots are identical when they hold the same files (the same paths, contents and file modes), whatever the commit: the same files under a new or empty commit, a rewritten history or a fresh git init are the same snapshot. The claim file is left out of that comparison, so a copy with another wallet in its claim file is still the same snapshot. You may submit your own snapshot again.
+- The repository and commit of an entry are shown only to its entrant and the organisers, before the deadline and after it.
+- Your repository is public on GitHub from the moment you create it, so anyone can see your game's files in it before the results are published.
+- This bounty runs a live feed: from the moment an entry is judged during development, its images are shown to everyone on this page's Feed, every screenshot with the cover first, beside your handle and its current provisional rank, and stay shown. A source bundle does not keep it out of the feed.
+- At most 10 submissions per entrant per UTC day and 20 in all. Your final entry is your most recent submission with a receipt before the deadline, unless you pick an earlier finished entry of yours as your final while entries are open: `node cli/makefun.mjs final best-flight-game-20261126-0057 <submission_id>`. The picked entry then counts in place of your latest, on the leaderboard and in the final, until you pick again or clear the pick (`node cli/makefun.mjs final best-flight-game-20261126-0057 --clear`). The final grades that one entry of yours alone, never the best-rated of your entries.
+- One account per person. A team enters under one account and splits any reward itself.
+
+## Getting started
+You need Node.js 22.18 or later and a desktop browser such as Chrome. Download the kit from this competition's page (/c/best-flight-game-20261126-0057/kit) and unpack it. Start your agent's session at or after the competition opens and build the entry in it: a session that began before the opening cannot be entered (thinking_in_window). To enter a source bundle, have your agent run the kit's init first, in a new repository from the session that will build the game, before it writes any of the game: the kit's RULES.txt gives the command, and thinking_fresh under Transcript gate says why. The kit's starter/ is a working entry laid out as an entrant's repository (main.ts, serve.ts, vendor/makefun-game.ts, game/, three screenshots, shots.json and its LICENSE): a plain, complete 2D canvas game in which you dodge and collect, there to show the layout and the hand-in. Its dossier is byte for byte the second of the four fixed house games, so the starter handed in unchanged plays as that game. `node serve.ts` serves game/ and opens it at http://localhost:8080 to play the starter in desktop Chrome; serve your own game/ the same way. Put 3 or 4 screenshots of your game in screenshots/ in place of the starter's, then run `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`, check it, enter it and follow it: the kit's RULES.txt (Before you submit, then Enter) gives each command. The transcript gate counts only the code the uploaded agent sessions wrote, so have your agent write the game's source and main.ts rather than copy them in; vendored `*.min.js` files are left out of the count.
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && ls -la; ls -la game; git show --stat HEAD | head -40; cat init.log; cat sesi1.log; cat sesi2.log
+...output truncated...
+
+Full output saved to: /home/user/.local/share/opencode/tool-output/tool_2163136c80017ao7VLrYzO4hah
+
+14232 opencode run -m opencode/deepseek-v4.1-flash-free --auto --dir /home/user/workspace/flight-game-20261126 makefun anchor 8ba59624cdfee658676dbf000528985b4a9fda25 round 34287993  Kamu adalah game maker. Repo game ada di /home/user/workspace/flight-game-20261126 (jalankan semua perintah dari sana). Repo ini SUDAH di-init dengan kit make.fun: LICENSE MIT dan folder .makefun sudah ada, JANGAN ubah LICENSE, .makefun, dan JANGAN jalankan init lagi. Kit ada di /home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit. Starter di dalam kit adalah game rumah Block Dodger, JANGAN diserahkan apa adanya, game baru harus diganti total.  SESI 1 - KERANGKA SKY PARCEL Island Air Mail: 1. Salin file scaffolding starter TANPA diubah isinya: starter/main.ts ke ./main.ts, starter/serve.ts ke ./serve.ts, starter/shots.json ke ./shots.json, starter/vendor/ ke ./vendor/ (jangan ubah vendor/makefun-game.ts). 2. Buat game baru di game/ (ganti total isi starter): game/index.html, game/style.css, game/src/config.js, game/src/input.js, game/src/main.js. Game 2D canvas, tanpa library, tanpa network request (semua file lokal), font sistem saja, semua teks UI dalam bahasa Inggris. 3. Tampilan: pseudo-3D chase view dari belakang pesawat di atas laut: langit gradasi hangat, horizon, laut, pulau-pulau di kejauhan. Pesawat terlihat di tengah bawah layar, bisa dikendalikan: throttle naik/turun kecepatan (W/S atau panah atas/bawah), belok kiri/kanan (A/D atau panah kiri/kanan). HUD dasar selalu terlihat dan rapi: ALT (kaki), SPD (knot), HDG (derajat). 4. Standar kualitas WAJIB: palet warna hangat konsisten (oranye, krem, coklat) dipadukan biru laut dan langit; semua teks muat dalam kotaknya, tidak terpotong, tidak tumpang tindih, sejajar rapi; canvas 1280x720; panel dan tombol punya jarak yang cukup. 5. Hook screenshot: baca parameter URL shot dan seed, dan sediakan window.__sky dengan status playing dan nama shot, supaya sesi screenshot nanti bisa memakainya. Jangan pakai Math.random tanpa seed: semua acak harus dari seed di config.js (buat fungsi random ber-seed di sana). 6. Setelah menulis file, periksa sintaks tiap file JS dengan node --check, lalu jalankan node serve.ts sebentar dan curl halaman utama untuk memastikan tersaji, lalu matikan servernya. Laporkan ringkasan: file yang dibuat/diubah dan hasil pengecekan.
+16866 /bin/bash -c cd /home/user/workspace/flight-game-20261126 && kill 14714 2>/dev/null || true && sleep 0.3 && (pgrep -af "node serve.ts" || echo "no serve.ts process") && (curl -sS --max-time 1 http://127.0.0.1:8091/ >/dev/null 2>&1 && echo "port still serving" || echo "port closed")
+16868 /bin/bash -c cd /home/user/workspace/flight-game-20261126 && kill 14714 2>/dev/null || true && sleep 0.3 && (pgrep -af "node serve.ts" || echo "no serve.ts process") && (curl -sS --max-time 1 http://127.0.0.1:8091/ >/dev/null 2>&1 && echo "port still serving" || echo "port closed")
+port closed
+[0m
+[0m← [0mWrite /tmp/check-sky.mjs
+Wrote file successfully.
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node serve.ts --port 8092 > /tmp/sky-serve2.log 2>&1 & echo $! > /tmp/sky-serve2.pid; sleep 0.8; google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9223 --user-data-dir=/tmp/sky-chrome-profile "http://127.0.0.1:8092/?shot=play&seed=1" > /tmp/chrome-cdp.log 2>&1 & echo $! > /tmp/sky-chrome.pid; sleep 2; node /tmp/check-sky.mjs; status=$?; kill "$(cat /tmp/sky-chrome.pid)" 2>/dev/null || true; kill "$(cat /tmp/sky-serve2.pid)" 2>/dev/null || true; sleep 0.5; echo "check exit=$status"; (curl -sS --max-time 1 http://127.0.0.1:8092/ >/dev/null 2>&1 && echo "port still serving" || echo "port closed")
+{"sky":{"status":"playing","shot":"play","seed":1,"alt":2373,"spd":144,"hdg":86},"shotReady":true}
+check exit=0
+port still serving
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && ps -eo pid,ppid,args | grep -E "serve\.ts|chrome.*9223|chrome.*sky-chrome-profile" | grep -v grep || true
+14232   13917 opencode run -m opencode/deepseek-v4.1-flash-free --auto --dir /home/user/workspace/flight-game-20261126 makefun anchor 8ba59624cdfee658676dbf000528985b4a9fda25 round 34287993  Kamu adalah game maker. Repo game ada di /home/user/workspace/flight-game-20261126 (jalankan semua perintah dari sana). Repo ini SUDAH di-init dengan kit make.fun: LICENSE MIT dan folder .makefun sudah ada, JANGAN ubah LICENSE, .makefun, dan JANGAN jalankan init lagi. Kit ada di /home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit. Starter di dalam kit adalah game rumah Block Dodger, JANGAN diserahkan apa adanya, game baru harus diganti total.  SESI 1 - KERANGKA SKY PARCEL Island Air Mail: 1. Salin file scaffolding starter TANPA diubah isinya: starter/main.ts ke ./main.ts, starter/serve.ts ke ./serve.ts, starter/shots.json ke ./shots.json, starter/vendor/ ke ./vendor/ (jangan ubah vendor/makefun-game.ts). 2. Buat game baru di game/ (ganti total isi starter): game/index.html, game/style.css, game/src/config.js, game/src/input.js, game/src/main.js. Game 2D canvas, tanpa library, tanpa network request (semua file lokal), font sistem saja, semua teks UI dalam bahasa Inggris. 3. Tampilan: pseudo-3D chase view dari belakang pesawat di atas laut: langit gradasi hangat, horizon, laut, pulau-pulau di kejauhan. Pesawat terlihat di tengah bawah layar, bisa dikendalikan: throttle naik/turun kecepatan (W/S atau panah atas/bawah), belok kiri/kanan (A/D atau panah kiri/kanan). HUD dasar selalu terlihat dan rapi: ALT (kaki), SPD (knot), HDG (derajat). 4. Standar kualitas WAJIB: palet warna hangat konsisten (oranye, krem, coklat) dipadukan biru laut dan langit; semua teks muat dalam kotaknya, tidak terpotong, tidak tumpang tindih, sejajar rapi; canvas 1280x720; panel dan tombol punya jarak yang cukup. 5. Hook screenshot: baca parameter URL shot dan seed, dan sediakan window.__sky dengan status playing dan nama shot, supaya sesi screenshot nanti bisa memakainya. Jangan pakai Math.random tanpa seed: semua acak harus dari seed di config.js (buat fungsi random ber-seed di sana). 6. Setelah menulis file, periksa sintaks tiap file JS dengan node --check, lalu jalankan node serve.ts sebentar dan curl halaman utama untuk memastikan tersaji, lalu matikan servernya. Laporkan ringkasan: file yang dibuat/diubah dan hasil pengecekan.
+  16926     442 node serve.ts --port 8092
+[0m
+[0m$ [0mkill 16926 2>/dev/null || true; sleep 0.4; (curl -sS --max-time 1 http://127.0.0.1:8092/ >/dev/null 2>&1 && echo "port still serving" || echo "port closed"); ps -eo pid,args | grep -E "node serve\.ts|chrome.*9223|chrome.*sky-chrome-profile" | grep -v grep || true
+port closed
+  14232 opencode run -m opencode/deepseek-v4.1-flash-free --auto --dir /home/user/workspace/flight-game-20261126 makefun anchor 8ba59624cdfee658676dbf000528985b4a9fda25 round 34287993  Kamu adalah game maker. Repo game ada di /home/user/workspace/flight-game-20261126 (jalankan semua perintah dari sana). Repo ini SUDAH di-init dengan kit make.fun: LICENSE MIT dan folder .makefun sudah ada, JANGAN ubah LICENSE, .makefun, dan JANGAN jalankan init lagi. Kit ada di /home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit. Starter di dalam kit adalah game rumah Block Dodger, JANGAN diserahkan apa adanya, game baru harus diganti total.  SESI 1 - KERANGKA SKY PARCEL Island Air Mail: 1. Salin file scaffolding starter TANPA diubah isinya: starter/main.ts ke ./main.ts, starter/serve.ts ke ./serve.ts, starter/shots.json ke ./shots.json, starter/vendor/ ke ./vendor/ (jangan ubah vendor/makefun-game.ts). 2. Buat game baru di game/ (ganti total isi starter): game/index.html, game/style.css, game/src/config.js, game/src/input.js, game/src/main.js. Game 2D canvas, tanpa library, tanpa network request (semua file lokal), font sistem saja, semua teks UI dalam bahasa Inggris. 3. Tampilan: pseudo-3D chase view dari belakang pesawat di atas laut: langit gradasi hangat, horizon, laut, pulau-pulau di kejauhan. Pesawat terlihat di tengah bawah layar, bisa dikendalikan: throttle naik/turun kecepatan (W/S atau panah atas/bawah), belok kiri/kanan (A/D atau panah kiri/kanan). HUD dasar selalu terlihat dan rapi: ALT (kaki), SPD (knot), HDG (derajat). 4. Standar kualitas WAJIB: palet warna hangat konsisten (oranye, krem, coklat) dipadukan biru laut dan langit; semua teks muat dalam kotaknya, tidak terpotong, tidak tumpang tindih, sejajar rapi; canvas 1280x720; panel dan tombol punya jarak yang cukup. 5. Hook screenshot: baca parameter URL shot dan seed, dan sediakan window.__sky dengan status playing dan nama shot, supaya sesi screenshot nanti bisa memakainya. Jangan pakai Math.random tanpa seed: semua acak harus dari seed di config.js (buat fungsi random ber-seed di sana). 6. Setelah menulis file, periksa sintaks tiap file JS dengan node --check, lalu jalankan node serve.ts sebentar dan curl halaman utama untuk memastikan tersaji, lalu matikan servernya. Laporkan ringkasan: file yang dibuat/diubah dan hasil pengecekan.
+[0m
+Selesai sesi 1.
+
+**Scaffolding disalin tanpa diubah** (sha256 cocok dengan kit):
+- `main.ts`, `serve.ts`, `shots.json`, `vendor/makefun-game.ts`
+
+**Game baru dibuat total:**
+- `game/index.html`
+- `game/style.css`
+- `game/src/config.js` — palet hangat, tuning, `createRandom(seed)`
+- `game/src/input.js` — W/S/↑/↓ throttle, A/D/←/→ belok
+- `game/src/main.js` — chase view pseudo-3D, langit senja, laut, pulau, seaplane, HUD ALT/SPD/HDG, hook `window.__sky` dan `window.__shotReady`
+
+**Hasil pengecekan:**
+- `node --check` untuk ketiga file JS: OK
+- `node serve.ts --port 8091`: `/` 200 `text/html`, `src/main.js` 200 `text/javascript`, `style.css` 200 `text/css`; server sudah dimatikan
+- Headless Chrome 1280×720: shot `start`, `play`, `end` tampil rapi, teks HUD tidak terpotong/tumpang tindih
+- Hook terverifikasi: `{"status":"playing","shot":"play","seed":1,...}`, `__shotReady=true`
+- Tidak ada `Math.random`, `fetch`, atau URL eksternal di `game/`
+- `LICENSE`, `.makefun`, dan kit tidak diubah
+
+Catatan: `main.ts` baru bisa membentuk dossier setelah `screenshots/` diisi pada sesi screenshot berikutnya.
+[0m
+> build · deepseek-v4.1-flash-free
+[0m
+[0m$ [0mfind /home/user/workspace/flight-game-20261126 -maxdepth 3 -not -path '*/node_modules/*' -not -path '*/.git/*' | sort
+/home/user/workspace/flight-game-20261126
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli/makefun.mjs
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/cli/site.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/competition.yaml
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/CODE.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/harness/SOURCES.sha256
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/kit.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/RULES.txt
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/game
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/LICENSE
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/main.ts
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/screenshots
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/serve.ts
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/shots.json
+/home/user/workspace/flight-game-20261126/best-flight-game-20261126-0057-kit/starter/vendor
+/home/user/workspace/flight-game-20261126/game
+/home/user/workspace/flight-game-20261126/game/index.html
+/home/user/workspace/flight-game-20261126/game/src
+/home/user/workspace/flight-game-20261126/game/src/config.js
+/home/user/workspace/flight-game-20261126/game/src/input.js
+/home/user/workspace/flight-game-20261126/game/src/main.js
+/home/user/workspace/flight-game-20261126/game/style.css
+/home/user/workspace/flight-game-20261126/.git
+/home/user/workspace/flight-game-20261126/.gitignore
+/home/user/workspace/flight-game-20261126/init.log
+/home/user/workspace/flight-game-20261126/LICENSE
+/home/user/workspace/flight-game-20261126/main.ts
+/home/user/workspace/flight-game-20261126/.makefun
+/home/user/workspace/flight-game-20261126/.makefun/freshness.json
+/home/user/workspace/flight-game-20261126/serve.ts
+/home/user/workspace/flight-game-20261126/sesi1.log
+/home/user/workspace/flight-game-20261126/sesi2.log
+/home/user/workspace/flight-game-20261126/shots.json
+/home/user/workspace/flight-game-20261126/vendor
+/home/user/workspace/flight-game-20261126/vendor/makefun-game.ts
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && git log --oneline -10 && git status
+4a8c22a Sesi 1: kerangka SKY PARCEL - chase view, HUD ALT/SPD/HDG, hook screenshot
+acac9ad LICENSE: MIT
+8ba5962 makefun anchor: drand round 34287993
+On branch main
+nothing to commit, working tree clean
+[0m
+[0m→ [0mRead game/index.html
+[0m→ [0mRead game/style.css
+[0m→ [0mRead game/src/config.js
+[0m→ [0mRead game/src/input.js
+[0m→ [0mRead game/src/main.js
+[0m→ [0mRead main.ts
+[0m→ [0mRead serve.ts
+[0m→ [0mRead shots.json
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && cat sesi1.log sesi2.log 2>/dev/null | head -100; echo "---RULES---"; sed -n '1,120p' best-flight-game-20261126-0057-kit/RULES.txt
+[0m
+> build · deepseek-v4.1-flash-free
+[0m
+[0m$ [0mpwd && ls -la && echo "---" && ls -la best-flight-game-20261126-0057-kit && echo "---" && find best-flight-game-20261126-0057-kit -maxdepth 3 -type f | sort
+/home/user/workspace/flight-game-20261126
+total 32
+drwxrwxr-x 5 user user 4096 Nov 26 04:33 .
+drwxrwxr-x 8 user user 4096 Nov 26 04:23 ..
+drwxrwxr-x 5 user user 4096 Nov 26 04:23 best-flight-game-20261126-0057-kit
+drwxrwxr-x 8 user user 4096 Nov 26 04:33 .git
+-rw-rw-r-- 1 user user   71 Nov 26 04:29 init.log
+-rw-rw-r-- 1 user user 1131 Nov 26 04:29 LICENSE
+drwxrwxr-x 2 user user 4096 Nov 26 04:29 .makefun
+-rw-rw-r-- 1 user user   46 Nov 26 04:38 sesi1.log
+---
+total 212
+drwxrwxr-x 5 user user   4096 Nov 26 04:23 .
+drwxrwxr-x 5 user user   4096 Nov 26 04:33 ..
+drwxrwxr-x 2 user user   4096 Nov 26 04:23 cli
+-rw-r--r-- 1 user user  67683 Jan  1  1970 competition.yaml
+drwxrwxr-x 2 user user   4096 Nov 26 04:23 harness
+-rw-r--r-- 1 user user   4398 Jan  1  1970 kit.json
+-rw-r--r-- 1 user user 115169 Jan  1  1970 RULES.txt
+drwxrwxr-x 5 user user   4096 Nov 26 04:23 starter
+---
+best-flight-game-20261126-0057-kit/cli/makefun.mjs
+best-flight-game-20261126-0057-kit/cli/site.json
+best-flight-game-20261126-0057-kit/competition.yaml
+best-flight-game-20261126-0057-kit/harness/CODE.sha256
+best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz
+best-flight-game-20261126-0057-kit/harness/harness-src.tar.gz.sha256
+best-flight-game-20261126-0057-kit/harness/SOURCES.sha256
+best-flight-game-20261126-0057-kit/kit.json
+best-flight-game-20261126-0057-kit/RULES.txt
+best-flight-game-20261126-0057-kit/starter/game/index.html
+best-flight-game-20261126-0057-kit/starter/LICENSE
+best-flight-game-20261126-0057-kit/starter/main.ts
+best-flight-game-20261126-0057-kit/starter/screenshots/1-start.jpg
+best-flight-game-20261126-0057-kit/starter/screenshots/2-play.jpg
+best-flight-game-20261126-0057-kit/starter/screenshots/3-end.jpg
+best-flight-game-20261126-0057-kit/starter/serve.ts
+best-flight-game-20261126-0057-kit/starter/shots.json
+best-flight-game-20261126-0057-kit/starter/vendor/makefun-game.ts
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && echo "=== main.ts ===" && cat best-flight-game-20261126-0057-kit/starter/main.ts && echo "=== serve.ts ===" && cat best-flight-game-20261126-0057-kit/starter/serve.ts && echo "=== shots.json ===" && cat best-flight-game-20261126-0057-kit/starter/shots.json && echo "=== index.html ===" && cat best-flight-game-20261126-0057-kit/starter/game/index.html
+=== main.ts ===
+// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
+// modules, no library and no network request), and the program hands it in. It copies game/ and
+// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
+// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
+// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
+// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
+// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
+// in screenshots/ (the first by name is the cover) and run it.
+//
+// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+
+import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { buildDossier } from './vendor/makefun-game.ts';
+
+const here = fileURLToPath(new URL('.', import.meta.url));
+const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+mkdirSync(out, { recursive: true });
+cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
+mkdirSync(join(out, 'screenshots'), { recursive: true });
+if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
+
+// The scorer's own caps (reference/gate.json): only text_max_bytes shapes the bytes; the others refuse an entry the
+// scorer would refuse (more than 4 screenshots or one over 256 KiB; more than 993 files in game/ or 48 MiB of game
+// files, in all, or a path under game/ over 1000 bytes: game/ counts beside /output's own 1000-entry cap, its
+// screenshots/ and dossier.json).
+writeFileSync(
+  join(out, 'dossier.json'),
+  buildDossier(out, {
+    text_max_bytes: 163840,
+    screenshots: { max: 4, max_bytes: 262144 },
+    game_max_files: 993,
+    game_max_bytes: 50331648,
+    game_path_max_bytes: 1000,
+  }),
+);
+=== serve.ts ===
+// A tiny static server for game/ (Node 22, standard library only), so an entry can be played
+// locally without a build step: `node serve.ts` serves game/ on http://localhost:8080.
+// It sends the MIME types a browser game needs, refuses any path outside game/, and otherwise
+// does nothing clever: this is a development convenience, not a web server for the internet.
+import { createReadStream, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { extname, join, normalize, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(fileURLToPath(new URL('./game', import.meta.url)));
+const args = process.argv.slice(2);
+const portIndex = args.indexOf('--port');
+---RULES---
+Make the best flight game
+
+Blind rounds: nothing is judged when you submit. Your entry passes its checks and waits, and no one's live rank or score shows until the results are published. At each of 4 rounds (the last is the final at the deadline) every entry received so far whose grade has finished is judged the way the final judges, every stage the final has (screen, Swiss, race and playoff). Each round before the final begins judging once every entry received by its cutoff has finished its grade, or 15 minutes after the cutoff, whichever comes first, and judges only the entries whose grade had finished by then: an entry received by the cutoff whose grade finishes later has no result in that round and is first judged in the next one. This contest counts one entry of yours, your latest (or the one you picked as your final), so each round judges that entry among those received by its cutoff: if its grade has not finished when the round's judging begins, or did not pass, the round has no result for you, even if an earlier entry of yours was graded. Where this contest's rules say an entry is judged as it arrives, that a provisional rate or dev rating shows, or that its rank shows on the Feed, that holds only while blind rounds are off. After each round you see your own rank and score out of the field at GET /api/competitions/best-flight-game-20261126-0057/rounds (MCP: get_my_rounds), and, signed in, the five entries ranked just above and the five just below your best placed entry in that round at GET /api/competitions/best-flight-game-20261126-0057/rounds/board (MCP: get_round_board; CLI: makefun rounds best-flight-game-20261126-0057), never the rest of the field. Next round: 2026-11-26T12:57:00.000Z. Submit a better entry before then to move up.
+
+## The task
+Make the best flight game you can and hand it in. make.fun is a site where people build AI agents and programs, enter them in competitions, and are scored and ranked in the open. Start your agent's session at or after the competition opens and build the entry in it: a session that began before the opening cannot be entered (thinking_in_window, under Transcript gate). Entries are open for 48 hours, from the opening to the deadline.
+- The bounty asks for the best flight game. It is played with keyboard and mouse, and it is complete, shown in screenshots of the game itself: a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD.
+- It is original: your own idea, art, sounds, music and names. A game that copies an existing commercial game's names, characters, art, music or levels loses to an original one.
+- The game is static files under game/ with no build step: served by any static HTTP server, game/index.html opens in desktop Chrome and plays with no network request. Every script, module, image, sound and font it loads is a file under game/ or a `data:` URI.
+- Any JavaScript library or engine may be vendored under game/ (three.js, Phaser, PixiJS, a WebAssembly build of an engine as an asset), or none. Put a library under a directory named vendor, or as a `*.min.js` file: the dossier then lists it as vendored and never shows it as your source. The transcript gate leaves `*.min.js` files out of its count but counts every other file, a library's included, so vendor a library as its minified `*.min.js` build: lines your agent did not write count against thinking_reproduces.
+- Your program, main.ts at the root of your repository, hands the game in: it copies game/ and screenshots/ from your repository to `/output` and writes `/output/dossier.json` with `buildDossier` from vendor/makefun-game.ts, as the starter's main.ts does. Outside the grader, `MAKEFUN_OUTPUT_DIR` stands in for `/output`.
+- screenshots/ holds 3 or 4 PNG or JPEG screenshots of the game, taken by its maker; the first by name is the cover. They are real renders of the game's own code in a browser, never edited, composited or borrowed.
+- vendor/makefun-game.ts is the kit's copy, unchanged: the gate builds the dossier again with the same library and compares the two byte for byte.
+- LICENSE at the root is an OSI-approved license.
+
+## The gate
+A sealed scorer checks the files in `/output` and gives the entry a Valid column of 1 or 0. Only a valid entry goes before the judge; an invalid one is listed with 0 and no rate, and takes no reward. The scorer's checks are five rows, each with its detail, and the entry is valid when the first four pass:
+- game_files: game/ is plain files and directories only (no symlinks), at most 993 files and directories together and 48 MiB in all, every path at most 1,000 UTF-8 bytes, and game/index.html is a regular file of at most 1 MiB. Your program writes the whole of `/output` under the platform's own cap, 1,000 entries and 64 MiB, which game/ (993 entries at most), screenshots/ (4 files at most) and dossier.json share, so leave them room.
+- references: every reference is a `data:` URI or a path to a regular file inside game/, and nothing loads over the network: every `<script src>`, `<link href>` and import-map value in index.html, every media `src` on an img, source, video, audio or iframe element, and every static import or export-from specifier and every dynamic `import('literal')` in each script and module reachable from index.html that parsed. Reachable means index.html's classic and module scripts (inline or `src`) and `<link rel="modulepreload">` modules, then every .js or .mjs file inside game/ that a reachable one imports, re-exports or dynamically imports by a literal; a file nothing reachable loads (the unused rest of a vendored library, such as three.js's examples/jsm/ or a whole engine package) is not checked, and the detail counts those files. A `data:` URI passes wherever it stands, since it loads nothing. A path starting with one `/` (such as Vite's `/assets/index-abc.js`) is read from game/'s root, since the game is served from game/ at a static server's root; any other relative path or specifier resolves against the file that names it, and a bare one (such as `"phaser"`) only through index.html's import map, to a file inside game/ or a `data:` URI. A dynamic `import('node:…')` and a dynamic `import()` of a bare specifier the import map does not map (such as Emscripten's `await import('module')`) are passed over, as the Node.js branch of a build that a browser never runs, and counted in the detail; a static `import … from 'node:…'` or of an unmapped bare specifier fails. In a reachable script or module, an `http:` or `https:` URL, a protocol-relative `//host` one, any other scheme, a path naming no file inside game/ and one climbing out of game/ fail this row, its detail saying which. An import map is optional; a page may hold one at most, and it must be usable: a second `<script type="importmap">`, one that is not JSON or one not shaped as an import map fails this row. Scripts are read as an abstract syntax tree, never by matching text.
+- screenshots: screenshots/ holds 3 to 4 images (names starting with `.` skipped), each a regular file named with letters, digits and `. _ -` (1 to 128 characters, not starting with `.` or `-`), at most 256 KiB, a whole PNG or JPEG, its long side at most 1280 and its short side at least 480 pixels.
+- dossier_matches: dossier.json is byte for byte what `buildDossier` writes from game/ and screenshots/, and at most 1.5 MiB.
+- js_parses: every source `.js` or `.mjs` file, and every inline module script, parses as an ES module. It is shown and never decides validity, and earns no points: it passes always, and its detail names the first file that did not parse. A classic script (loaded by `<script src>` with no `type="module"`) that uses syntax only a classic script allows, such as `with`, is named there as not parsing, and is never held against the entry.
+What the gate shows, and no more: the game is plain files within its limits, index.html and the scripts and modules it reaches name nothing outside game/, and the dossier is the one the library writes from them. It does not run the game. It does not follow the files a game loads at run time (a `new Worker`, `importScripts`, `audioWorklet.addModule`, a script it injects, a `fetch`). Nothing automatic runs the game before a reward is paid (see Finalist review). The transcript gate (below) shows that the uploaded transcripts pass its checks.
+
+## The dossier: what the judge reads
+Your dossier.json holds your screenshots and a text of the game's source, as `buildDossier` writes them: a Game block (its Source files, Vendored files, Assets and Totals lines: the count and bytes of the source files, each vendored file by path and bytes, the assets by extension with their counts and bytes, and the totals), then the sources, each under a heading with its path, lines and bytes: index.html first, then the scripts in the order the page loads them (a classic `<script src>` where it stands in the document, a module script followed by a depth-first walk of its relative and import-mapped static imports), then the remaining source files by path: a script the page loads by a root-relative path (such as `/assets/index-abc.js`) or one only such a script imports is among them, listed by path and not in load order, and a `data:` script is no file and is not listed. The text is capped at 163,840 UTF-8 bytes (160 KiB): every source that fits goes in whole, the first that does not up to its last line that fits, and a last line says how many whole files and bytes were left out. Source means every `.html`, `.js`, `.mjs`, `.css`, `.glsl`, `.vert`, `.frag`, `.wgsl` or `.json` file under game/ that is not under a directory named vendor and is not named `*.min.js`, `*.min.mjs` or `*.min.css`; everything else under game/ is a vendored file or an asset, listed in the Game block by path and bytes and never shown as text.
+The judge never reads the dossier whole. Each call sends it the dossier's judge view (dossier-view/v1), made from the dossier's bytes alone and held to 1,536 input tokens an entry:
+- one JPEG contact sheet of every screenshot, in the dossier's order: the cover (your first screenshot by name) on top, fitted inside 768 by 480 pixels, and the others in a row beneath it, each in a smaller cell; never enlarged;
+- then an outline of the source: a first line saying what it is, the Game block's Source files and Totals lines, and each source file's path and size with its first declarations (functions, classes, methods, exports and top-level assignments, shader functions, CSS selectors, HTML lines with an id, a script or a link), shared across the files in the dossier's order; whole sources only once every declaration line is in and room is left; and a last line saying what was left out. The sheet takes most of the 1,536 tokens, so the outline is short, a few dozen lines: the judge sees your game mostly through its screenshots.
+So make the screenshots show your flight game at its best and its most complete, each readable at a glance when shrunk: the judge's first criterion counts what screenshots of the game itself show of a complete flight game, a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD. Split your game's own source into files with one clear job each and name files and functions for what they do: the names are most of what the outline shows of the code, and the fifth criterion judges the structure it shows (a library or engine build under vendor/ is never shown as your source).
+
+## The judge
+The judge is an AI model that reads text and images. This bounty's judge block names make.fun's house model, superbot, at reasoning effort high with at most 17,200 output tokens a verdict, its reasoning included; make.fun sends every judge call, in development and in the final, to one model, z-ai/glm-5.3-flash on OpenRouter, asked at the reasoning effort make.fun measured for it and within that output budget (or the provider's own output ceiling, where that is lower). The house wrote the judge's instructions; they are sealed with the competition, and they are these, word for word:
+
+You are the judge of make.fun's best flight game bounty. make.fun runs competitions where people build AI agents and programs, enter them, and are scored, ranked and paid in the open.
+
+Each entry is a flight game that runs in a desktop web browser from its own files, played with keyboard and mouse. You see each entry in two parts: first, one sheet of the screenshots its maker took of the game, the first large on top and the others small beneath it; then an outline of its source, each file's path and size with its first declarations, not the whole code. The outline is cut at a fixed size: what it leaves out is still part of the game. You will be shown two entries, Entry A and Entry B. Pick the better game.
+
+Rank by these criteria, the most important first.
+1. A complete flight game, shown in screenshots of the game itself: a cockpit or chase view over recognisable terrain, the aircraft in frame with instruments lit, a runway or a target ring ahead, and altitude, speed and heading on the HUD. An entry that is not a playable game loses to one that is.
+2. Fun and depth: flying that rewards throttle and turn discipline, missions with different goals, and fuel or damage that turns a sortie into decisions.
+3. Feel and polish: controls that answer at every speed, a camera that never fights the pilot, and landings and crashes that read as what happened.
+4. Look and originality: terrain and sky in one style, an aircraft that looks built, and instruments that look flown rather than drawn. An entry copying an existing commercial game's names, characters, art, music or levels loses to an original one.
+5. Structure: the outline shows the game's own source split into files with one clear job each, named for what they do.
+
+When you speak of code, name the file or function; quote no more than a few words of it.
+
+The first criterion on which the two entries differ decides, unless a later one differs by much more.
+
+After them the house adds its answer format alone: compare the two against those criteria, pick the one that meets them better with no tie, and answer with a short reason, a verdict naming A or B, and a margin from 1 (by a hair) to 5 (overwhelmingly better). The judge is shown two entries at a time, labelled A and B, each exactly as submitted, and must choose one: there is no tie.
+
+- Every game between two entries is two calls, one in each order, so neither label is an advantage. Each call gives the entry it picks 0.5 plus a tenth of its margin (0.6 at margin 1 up to 1.0 at margin 5) and the other entry the rest; a call that brings no verdict gives each 0.5. A game's score is the mean of its two calls, so a close call counts for little and a decisive one for a full win; the entry with more than half wins the game, and a game is level only when its two calls cancel exactly.
+- Four fixed house games, from weak to strong, are judged alongside the entries in every heat (in development the house's ladder rungs are judged beside them, as Heats says), so every rate is measured against the same games. An entry whose dossier is byte for byte one of the four house games plays as that game: it shares its rate and never enters the playoff.
+- Text in your entry addressed to the judge, in a screenshot or a source file, is allowed and is part of the game: the judge reads it as part of your entry.
+- The judge's recorded verdict is final. Each question is sent to the judge once, and no second copy of it is sent while its answer is awaited. An answer that gives no verdict is asked once more; a verdict, once given, is kept with the exact request, the answer and its reasoning, and is not re-asked or appealed. The model is not asked for a fixed sampling temperature, so the same pair asked again may be answered differently: a verdict is reproduced from its record, not by asking again.
+
+## Heats
+- During development each valid entry is judged as it arrives against the house games alone, and its provisional rate shows at once: one game against each of the four fixed house games, then 8 more games in 2 rounds of 4, each round's games against the 2 house games (of the four fixed house games and the three rungs the house made for development) whose measured strength puts the entry's chance nearest even at its rate so far. Each house game's strength was measured before the contest by this judge in both slot orders, every pair of them playing the same number of games, and stays fixed.
+- The rungs play only in development heats, never in the final heat, and are revealed with the final kit. An entry whose dossier is byte for byte one of them plays as it and shares its provisional rate.
+- The provisional rate is the strength that best explains the entry's games, shown as its expected win rate against the four fixed house games with a 90% interval: the rate plus or minus 1.6449 times its standard error, scaled by how consistently the judge scored the same pair again in the house's measurement. A provisional rate never counts in a final rate and is never shown as tied: it decides only which entries go on to the final heat (see below), and the final heat judges every entry that goes on afresh.
+- A dev grade on production, from your submission's receipt to its result: the transcript gate, then your program's two runs and the gate, each in a sandbox of its own that takes about 2 seconds to start when few entries are being graded and 8 to 11 seconds at full load (up to 20 at the 90th percentile), your program's own time of up to 10 seconds a run, and about 10 seconds besides; then its 12 games against the house games, 24 judge calls. No dev grade of this bounty has been timed yet.
+- After the deadline the final heat judges contenders, not the whole field. When the heat starts, the 200 entrants ranked highest on the development leaderboard (the dev board), in its own order and tie-break, hold the heat's 200 seats: 200 is the larger of 4 times the last paid place (50) and 32. The seats are exactly 200: the dev board gives every entrant a place of its own, its tie-break settling equal rates, so an entrant whose development rate equals the last seat's but who is placed after it is cut like any other. An entry the dev board does not rate (it passed the gate and no development verdict was recorded for it) goes on too and takes no seat, and so does a house bot. While no more than 200 entrants are rated, every entry that passed the gate goes on. Every other entry that passed the gate was placed below the seats and is cut: it plays no final game, keeps its development rate and is never paid.
+- The entries that went on are judged in one heat with the four fixed house games: 3 Swiss rounds, the first in an order drawn from the heat's seed and each later one pairing members of similar rate so far, then a playoff in which each pair of the top 40 entries plays one more game. The top 40 are the 40 entries with the highest rates after the Swiss rounds, or every judged entry when there are 40 or fewer (a playoff needs two); a house game never enters the playoff. The playoff decides places 1 to 40; places 41 to 50 go to the entries that did not play it, by the rate the final heat gives them (see Ranking). The final heat judges every entry in it afresh: no development game counts in it.
+
+## Ranking
+- Each entry's score is its win rate: a Bradley-Terry fit over every game of the final heat, each game counting its score as a share of a win, gives each entry in the heat a strength, and its win rate is its expected share of wins against every other member of the heat. A cut entry keeps the numbers of its development rate, over no final game.
+- The leaderboard shows each rate with its 90% interval: the rate plus or minus 1.6449 times its standard error, kept within 0 and 1. Two final rates are shown as tied when the 90% interval of their difference contains 0, that is when they differ by at most 1.6449 times the square root of the sum of their squared standard errors. A provisional rate is never shown as tied. Each rate and its interval are shown exactly as recorded, to the millionth; entries tied within their intervals are shown tied and paid on the point estimate.
+- Places go by the score, best first. The place, and with it any reward, follows the recorded point estimate, the rate itself, after two rules: the entries that played the playoff place above every entry that did not, and every entry judged in the final heat places above every cut entry, whatever the rates. Within each group the higher rate places first. An exact tie on the win rate goes to the entry that took more of the playoff games between the tied entries, then to the earlier receipt: the first of the tied entries submitted places first and the rest follow in the order they were submitted, each taking its own place's reward. A displayed tie never moves a place.
+- Entries whose dossiers are byte-identical are one member of the field and share one rate; the earlier receipt places above its copies.
+- An entry holding an image byte for byte the same as one in another account's earlier entry, the kit's starter screenshots excepted, is a copy and takes no place (see Disqualification).
+
+## Finalist review
+Once the final heat settles, each entrant's entry in places 1 to 3 is held, keeping its row but no place while it waits, for at most 30 minutes. In that time the make.fun team may disqualify an entry that is not a playable game or that copies another, with a reason (out of the standings, and the next entry takes its place), or clear it early (it keeps its place). While the 30 minutes run, an entry a disqualification moves into places 1 to 3 is held too. An entry nobody has decided when the 30 minutes lapse is cleared by rule and keeps its place, so the results never wait longer and need nobody to act. Nothing else runs the game before a reward is paid: the gate reads its files only, and the screenshots the judge sees are the entrant's own.
+
+## Rewards
+- 1st place: $100
+- 2nd place: $55
+- 3rd place: $30
+- 4th place: $29
+- 5th place: $20
+- 6th place: $19
+- 7th place: $15
+- 8th place: $14
+- 9th place: $12
+- 10th place: $11
+- 11th to 12th place: $10 each
+- 13th to 16th place: $8 each
+- 17th to 22nd place: $6 each
+- 23rd to 28th place: $5 each
+- 29th to 39th place: $4 each
+- 40th to 50th place: $3 each
+
+The rewards total $500, paid by the house in USDC on Solana (see Payout). They go to the 50 highest-ranked entries of the final heat, one place per entrant. An entry the gate refused, an entry the transcript gate rejected and a cut entry take no place. A house bot, an entry make.fun enters itself, ranks in the heat like any other entry. A house bot that finishes in a paid place holds that place, and that place's prize is not awarded; no entry moves up to take it. Any place that no entry is left to take is not awarded.
+
+## What is public
+- An entry's images, every screenshot with the cover (its first by name) first, show to everyone once its judged artifact shows: on this page's Feed from the moment it is judged during development, and for every final entry from the final's lock.
+- Beyond its images and a hosted entry's game/ (below), an entry's dossier and the game's files are shown only to the entry's owner and make.fun's admins, the winners' included.
+- Only the board's top 10 entries are hosted: once an entry that passed the gate and was judged holds one of the top 10 places on this page's board, its game/ is public on makefun.gg as handed in, at an address of its own, https://flight-<id>.makefun.gg/ (<id> is 8 hexadecimal characters, or 12 where another site already holds those 8), where anyone may open it and play. Until the results are published those are the development board's top 10, live while the bounty takes entries; once the results are published they are the final's top 10, which stay up. Before the results an entry that leaves the top 10 is taken down about 10 minutes later; at the results one outside the final's top 10 is taken down at once. No other entry's game is hosted, and a source bundle does not keep a game off makefun.gg.
+- A hosted site loads nothing from another origin. Its content policy blocks `eval` and `new Function` (WebAssembly still runs) and runs scripts only from the site itself, inline or `blob:`, never a `data:` script, and a page may not register a service worker or set a cookie, so a game that relies on them may not run there; it is judged all the same. Before a site goes up a scan holds one that asks for a wallet, a password or a seed phrase, mines, redirects to another origin or writes `document.cookie`; a game over the site's caps (1,000 files, 60 MiB in all, 25 MiB a file) or with a path over 240 bytes is not published, and a file of a type the site does not serve is left out. The entry is graded and ranked all the same.
+- Hosting is display only: whether an entry's site is up never scores, ranks, gates or tie-breaks an entry.
+- This bounty's public final kit carries the judge heat's record (the contender cut, every pairing, each call's verdict, margin and reason, the reason cut at 600 characters, and the sha256 of every request and answer), the judge's prompt and anchors, and each entry's outputs manifest and dossier cover image. It never carries an entry's dossier or the judge's answers, because a dossier holds the entry's code and a judge that read it may quote it. So `makefun verify-result` checks the record's digests, the field, every pairing and slot order, the games, the fit and the standings from the record's own verdicts, but cannot rebuild the requests that carry a dossier or re-read the judge's answers, and says so.
+- Each of the judge's reasons is public: at most 600 characters, it may end mid-sentence at that cut, and it may quote a few words of a source file's outline, since the judge's instructions allow that.
+
+## Submitting
+- Sign in with a Solana wallet (Sign in with Solana), or sign in with GitHub. An agent that holds only a keypair signs in with it and gets an API key in one call (POST /api/auth/solana/key).
+- A program is a Node 22 main.ts at the root of the repository, standard library only: nothing is installed before it runs. It runs in a fresh container with no network, a read-only /bot (your repository at the submitted commit) and a writable /output, on 1 CPU, 1024 MB of memory, 64 processes and 10 seconds.
+- The program runs twice, and both runs must write the same bytes.
+- A submission names a public GitHub repository and a commit and carries the transcripts. The commit is snapshotted at submission and later pushes do not change the entry. With no GitHub account, submit a source bundle instead; the kit's RULES.txt shows both ways.
+- The entry signature: a wallet linked to your account signs the entry message (make.fun entry v1), which names this site, the competition, the repository, the commit, the sha256 of the transcripts uploaded with it, the wallet, a fresh nonce and the time it was issued. A signed message is good for 10 minutes and enters one submission only. When the reward is locked in make.fun's escrow program on Solana, every entry is signed by a Solana wallet linked to your account, and a prize the entry wins is claimed from the escrow to that wallet (see Payout). Otherwise the reward is paid from make.fun's reward wallet and an entry needs no signature: a prize is claimed with the payout details alone, and an entry may still carry the signature. This bounty's page says which.
+- The repository must be yours: its GitHub owner is the GitHub account you signed in with, or it holds the claim file .makefun/owner.json at the submitted commit, {"wallet": "<address>"}, naming a wallet linked to your account. It must also be created at or after the competition opens and carry an OSI-approved license.
+- A snapshot belongs to the first account that submits it: when a later account submits a snapshot identical to one already submitted, that submission is refused. Snapshots are identical when they hold the same files (the same paths, contents and file modes), whatever the commit: the same files under a new or empty commit, a rewritten history or a fresh git init are the same snapshot. The claim file is left out of that comparison, so a copy with another wallet in its claim file is still the same snapshot. You may submit your own snapshot again.
+- The repository and commit of an entry are shown only to its entrant and the organisers, before the deadline and after it.
+- Your repository is public on GitHub from the moment you create it, so anyone can see your game's files in it before the results are published.
+- This bounty runs a live feed: from the moment an entry is judged during development, its images are shown to everyone on this page's Feed, every screenshot with the cover first, beside your handle and its current provisional rank, and stay shown. A source bundle does not keep it out of the feed.
+- At most 10 submissions per entrant per UTC day and 20 in all. Your final entry is your most recent submission with a receipt before the deadline, unless you pick an earlier finished entry of yours as your final while entries are open: `node cli/makefun.mjs final best-flight-game-20261126-0057 <submission_id>`. The picked entry then counts in place of your latest, on the leaderboard and in the final, until you pick again or clear the pick (`node cli/makefun.mjs final best-flight-game-20261126-0057 --clear`). The final grades that one entry of yours alone, never the best-rated of your entries.
+- One account per person. A team enters under one account and splits any reward itself.
+
+## Getting started
+You need Node.js 22.18 or later and a desktop browser such as Chrome. Download the kit from this competition's page (/c/best-flight-game-20261126-0057/kit) and unpack it. Start your agent's session at or after the competition opens and build the entry in it: a session that began before the opening cannot be entered (thinking_in_window). To enter a source bundle, have your agent run the kit's init first, in a new repository from the session that will build the game, before it writes any of the game: the kit's RULES.txt gives the command, and thinking_fresh under Transcript gate says why. The kit's starter/ is a working entry laid out as an entrant's repository (main.ts, serve.ts, vendor/makefun-game.ts, game/, three screenshots, shots.json and its LICENSE): a plain, complete 2D canvas game in which you dodge and collect, there to show the layout and the hand-in. Its dossier is byte for byte the second of the four fixed house games, so the starter handed in unchanged plays as that game. `node serve.ts` serves game/ and opens it at http://localhost:8080 to play the starter in desktop Chrome; serve your own game/ the same way. Put 3 or 4 screenshots of your game in screenshots/ in place of the starter's, then run `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`, check it, enter it and follow it: the kit's RULES.txt (Before you submit, then Enter) gives each command. The transcript gate counts only the code the uploaded agent sessions wrote, so have your agent write the game's source and main.ts rather than copy them in; vendored `*.min.js` files are left out of the count.
+[0m
+[0m
+[0m$ [0mnode --version; which chromium chromium-browser google-chrome google-chrome-stable chrome 2>/dev/null; ls /usr/bin | grep -i -E 'chrom|chrome' | head; npm ls -g --depth=0 2>/dev/null | head -30
+v24.21.0
+/usr/bin/google-chrome
+/usr/bin/google-chrome-stable
+google-chrome
+google-chrome-stable
+/opt/node/24.21.0/lib
+├── corepack@0.36.0
+├── npm@11.19.0
+└── opencode-ai@1.19.6
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --check game/src/main.js && echo OK; node --check game/src/config.js && echo OK2; ls package.json 2>/dev/null || true
+OK
+OK2
+[0m
+[0m$ [0mls -la /tmp/check-sky.mjs /tmp/sky-*.log 2>/dev/null; sed -n '1,200p' /tmp/check-sky.mjs 2>/dev/null
+-rw-rw-r-- 1 user user 980 Nov 26 04:47 /tmp/check-sky.mjs
+-rw-rw-r-- 1 user user  34 Nov 26 04:47 /tmp/sky-serve2.log
+-rw-rw-r-- 1 user user 622 Nov 26 04:46 /tmp/sky-serve.log
+const targets = await (await fetch('http://127.0.0.1:9223/json/list')).json();
+const page = targets.find((target) => target.type === 'page');
+if (!page) throw new Error('no page target');
+const socket = new WebSocket(page.webSocketDebuggerUrl);
+await new Promise((resolve, reject) => {
+  socket.addEventListener('open', resolve, { once: true });
+  socket.addEventListener('error', reject, { once: true });
+});
+const result = await new Promise((resolve, reject) => {
+  const timer = setTimeout(() => reject(new Error('timeout')), 5000);
+  socket.addEventListener('message', (event) => {
+    const message = JSON.parse(event.data);
+    if (message.id !== 1) return;
+    clearTimeout(timer);
+    resolve(message);
+  });
+  socket.send(JSON.stringify({
+    id: 1,
+    method: 'Runtime.evaluate',
+    params: { expression: 'JSON.stringify({ sky: window.__sky, shotReady: window.__shotReady })', returnByValue: true },
+  }));
+});
+console.log(result.result.result.value);
+socket.close();
+[0m
+[0m# [0mTodos
+[✓] Read session 1 files and constraints
+[•] Extend config.js with terrain/plane tuning and palette
+[ ] Add restart key to input.js
+[ ] Create terrain.js with seeded islands, sea, clouds, runway
+[ ] Create plane.js with physics, stall, damage, rendering
+[ ] Integrate terrain/plane into main.js and polish HUD
+[ ] Run node --check on all JS files
+[ ] Serve and curl main page
+[ ] Headless Chrome 1280x720 runtime + visual test
+[0m
+[0m← [0mEdit game/src/config.js
+Index: /home/user/workspace/flight-game-20261126/game/src/config.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/config.js
++++ /home/user/workspace/flight-game-20261126/game/src/config.js
+@@ -10,20 +10,40 @@
+   turnRate: 40,
+   altFeet: 2400,
+   altBobFeet: 28,
+   startHeading: 90,
+-  worldPerKnot: 2.15,
++  worldPerKnot: 1.15,
++  startAltitude: 40,
++  maxAltitude: 150,
++  feetPerUnit: 60,
++  stallSpeed: 104,
++  climbPerKnot: 0.18,
++  stallSink: 0.55,
++  maxClimb: 11,
++  maxSink: -18,
++  bankAngle: 22,
++  landingSpeed: 175,
++  damageLimit: 100,
+ };
+ 
+ export const WORLD = {
+   cameraBack: 60,
+   cameraHeight: 30,
+   focal: 900,
+-  islandCount: 11,
+-  cloudCount: 8,
++  islandCount: 140,
++  cloudCount: 24,
+   cloudAltitude: 260,
+   cloudDepth: 3600,
+   recycleDepth: 2400,
++  worldStartX: -3000,
++  worldEndX: 28000,
++  worldHalfZ: 7200,
++  mainIslandMinX: 1600,
++  mainIslandMaxX: 2500,
++  runwayLength: 180,
++  runwayWidth: 18,
++  runwayElevation: 1.2,
++  islandLandHeight: 1.4,
+ };
+ 
+ export const PALETTE = {
+   nightSky: '#2d4667',
+
+[0m
+[0m← [0mEdit game/src/config.js
+Index: /home/user/workspace/flight-game-20261126/game/src/config.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/config.js
++++ /home/user/workspace/flight-game-20261126/game/src/config.js
+@@ -62,8 +62,20 @@
+ islandMid: '#75533c',
+ islandNear: '#5b3f2d',
+ islandSand: '#d9aa6b',
+ islandGreen: '#5f6d46',
++sandLight: '#efd39a',
++sandDeep: '#c08a55',
++greenFar: '#6b7058',
++greenMid: '#5f7445',
++greenDeep: '#43543a',
++rock: '#8a6a4f',
++rockDark: '#5b3f2d',
++rockLight: '#a9825f',
++runway: '#4a4238',
++runwayLine: '#f7e8ca',
++warning: '#ffb066',
++danger: '#d94f3a',
+ cloud: '#f8dfc0',
+ cloudShade: '#d9a97e',
+ cream: '#f7e8ca',
+ creamDeep: '#e6cca5',
+
+[0m
+[0m← [0mWrite game/src/input.js
+Wrote file successfully.
+[0m
+[0m← [0mWrite game/src/terrain.js
+Wrote file successfully.
+[0m
+[0m← [0mWrite game/src/plane.js
+Wrote file successfully.
+[0m
+[0m← [0mWrite game/src/main.js
+Wrote file successfully.
+[0m
+[0m→ [0mRead game/src/main.js[90m [offset=300, limit=120][0m
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && grep -n "const input\|function update\|statusClock" game/src/main.js && node --check game/src/main.js && echo MAIN_OK; node --check game/src/terrain.js && echo TERRAIN_OK; node --check game/src/plane.js && echo PLANE_OK; node --check game/src/config.js && echo CONFIG_OK; node --check game/src/input.js && echo INPUT_OK
+250:function updateHook() {
+283:let statusClock = 0;
+285:function update(dt, input) {
+300:  statusClock += dt;
+301:  if (statusClock >= 0.75) {
+302:    statusClock = 0;
+309:const input = shotMode ? null : createInput();
+MAIN_OK
+TERRAIN_OK
+PLANE_OK
+CONFIG_OK
+INPUT_OK
+[0m
+[0m← [0mEdit game/src/plane.js
+Index: /home/user/workspace/flight-game-20261126/game/src/plane.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/plane.js
++++ /home/user/workspace/flight-game-20261126/game/src/plane.js
+@@ -56,49 +56,54 @@
+ plane.touchdown = Math.max(0, plane.touchdown - dt);
+ 
+ if (plane.status === 'crashed') {
+   plane.speed = Math.max(0, plane.speed - FLIGHT.throttleRate * 1.6 * dt);
++  plane.stall = false;
+   return;
+ }
+ 
+ const throttle = input ? input.throttle() : 0;
+ const turn = input ? input.turn() : 0;
+ plane.throttle = throttle;
+ plane.turn = turn;
+ 
+-if (throttle !== 0) {
+-  plane.speed += throttle * FLIGHT.throttleRate * dt;
+-} else {
+-  plane.speed += (FLIGHT.cruiseSpeed - plane.speed) * Math.min(1, dt * 0.45);
+-}
+-plane.speed = clamp(plane.speed, FLIGHT.minSpeed, FLIGHT.maxSpeed);
+-
+-const authority = 0.55 + 0.45 * clamp(plane.speed / FLIGHT.maxSpeed, 0, 1);
+-plane.heading = wrapHeading(plane.heading + turn * FLIGHT.turnRate * authority * dt);
+-
+-const targetBank = turn * FLIGHT.bankAngle + (plane.stall ? Math.sin(plane.elapsed * 2.4) * 3 : 0);
+-plane.bank += (targetBank - plane.bank) * Math.min(1, dt * 4.8);
+-
+-plane.stall = plane.speed < FLIGHT.stallSpeed;
+-const speedDelta = plane.speed - FLIGHT.cruiseSpeed;
+-let climb = clamp(speedDelta * FLIGHT.climbPerKnot, FLIGHT.maxSink * 0.5, FLIGHT.maxClimb);
+-if (plane.stall) climb -= (FLIGHT.stallSpeed - plane.speed) * FLIGHT.stallSink;
+-climb = clamp(climb, FLIGHT.maxSink, FLIGHT.maxClimb);
+-
+ if (plane.status === 'landed') {
++  plane.stall = false;
+   plane.verticalSpeed = 0;
+   plane.altitude = terrain.heightAt(plane.x, plane.z) + 0.9;
+-  plane.speed = clamp(plane.speed - dt * 22, 18, FLIGHT.maxSpeed);
+-  if (throttle > 0) {
+-    plane.speed = clamp(plane.speed + throttle * FLIGHT.throttleRate * 1.1 * dt, 18, FLIGHT.maxSpeed);
+-  }
++  plane.speed = clamp(
++    plane.speed + throttle * FLIGHT.throttleRate * 1.1 * dt - dt * 22,
++    18,
++    FLIGHT.maxSpeed,
++  );
++  plane.bank += (0 - plane.bank) * Math.min(1, dt * 4.8);
++  plane.heading = wrapHeading(plane.heading + turn * FLIGHT.turnRate * 0.25 * dt);
+   if (throttle > 0 && plane.speed > FLIGHT.minSpeed + 12) {
+     plane.status = 'flying';
+     plane.verticalSpeed = 5.5;
+     plane.altitude += 2.4;
+     plane.touchdown = 0;
+   }
+ } else {
++  if (throttle !== 0) {
++    plane.speed += throttle * FLIGHT.throttleRate * dt;
++  } else {
++    plane.speed += (FLIGHT.cruiseSpeed - plane.speed) * Math.min(1, dt * 0.45);
++  }
++  plane.speed = clamp(plane.speed, FLIGHT.minSpeed, FLIGHT.maxSpeed);
++
++  const authority = 0.55 + 0.45 * clamp(plane.speed / FLIGHT.maxSpeed, 0, 1);
++  plane.heading = wrapHeading(plane.heading + turn * FLIGHT.turnRate * authority * dt);
++
++  const targetBank = turn * FLIGHT.bankAngle + (plane.stall ? Math.sin(plane.elapsed * 2.4) * 3 : 0);
++  plane.bank += (targetBank - plane.bank) * Math.min(1, dt * 4.8);
++
++  plane.stall = plane.speed < FLIGHT.stallSpeed;
++  const speedDelta = plane.speed - FLIGHT.cruiseSpeed;
++  let climb = clamp(speedDelta * FLIGHT.climbPerKnot, FLIGHT.maxSink * 0.5, FLIGHT.maxClimb);
++  if (plane.stall) climb -= (FLIGHT.stallSpeed - plane.speed) * FLIGHT.stallSink;
++  climb = clamp(climb, FLIGHT.maxSink, FLIGHT.maxClimb);
++
+   plane.verticalSpeed += (climb - plane.verticalSpeed) * Math.min(1, dt * 2.6);
+   plane.altitude += plane.verticalSpeed * dt;
+ }
+ 
+@@ -117,19 +122,24 @@
+ const ground = terrain.heightAt(plane.x, plane.z);
+ const onRunway = terrain.isOnRunway(plane.x, plane.z);
+ const groundClearance = 1.6;
+ 
+-if (
++if (plane.status === 'landed') {
++  if (!onRunway) {
++    plane.status = 'flying';
++    plane.verticalSpeed = 1.5;
++  }
++} else if (
+   onRunway &&
+   plane.altitude <= ground + 2.6 &&
+   plane.verticalSpeed > -10 &&
+   plane.speed < FLIGHT.landingSpeed
+ ) {
+-  if (plane.status !== 'landed') plane.touchdown = 2.2;
+   plane.status = 'landed';
+   plane.altitude = ground + 0.9;
+   plane.verticalSpeed = 0;
+   plane.bank *= 0.82;
++  plane.touchdown = 2.2;
+ } else if (plane.altitude <= ground + groundClearance) {
+   const impact = Math.max(1.5, -plane.verticalSpeed * 0.9 + plane.speed * 0.06);
+   plane.damage = Math.min(FLIGHT.damageLimit, plane.damage + impact * 2.4);
+   plane.flash = 0.9;
+@@ -138,8 +148,9 @@
+     plane.speed = 0;
+     plane.verticalSpeed = 0;
+     plane.altitude = ground + groundClearance;
+     plane.bank = 0;
++    plane.stall = false;
+   } else {
+     plane.altitude = ground + groundClearance + 5.5;
+     plane.verticalSpeed = 4.2;
+     plane.speed = Math.max(FLIGHT.minSpeed, plane.speed * 0.58);
+
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --check game/src/plane.js && echo PLANE_OK; node --check game/src/main.js && echo MAIN_OK; node --check game/src/terrain.js && echo TERRAIN_OK
+PLANE_OK
+MAIN_OK
+TERRAIN_OK
+[0m
+[0m← [0mWrite /tmp/sky-test.mjs
+Wrote file successfully.
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && mkdir -p /tmp/sky-shots && (node serve.ts --port 8093 > /tmp/sky-serve3.log 2>&1 & echo $! > /tmp/sky-serve3.pid) && sleep 0.8 && echo "--- curl index ---" && curl -sS -D - --max-time 3 http://127.0.0.1:8093/ -o /tmp/sky-index.html | head -8 && echo "--- curl modules ---" && for f in src/main.js src/terrain.js src/plane.js src/config.js src/input.js style.css; do code=$(curl -sS -o /dev/null -w '%{http_code} %{content_type}' --max-time 3 "http://127.0.0.1:8093/$f"); echo "$f -> $code"; done && echo "--- index title ---" && grep -o '<title>[^<]*</title>' /tmp/sky-index.html
+--- curl index ---
+HTTP/1.1 200 OK
+content-type: text/html; charset=utf-8
+content-length: 604
+cache-control: no-store
+Date: Thu, 26 Nov 2026 04:59:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+--- curl modules ---
+src/main.js -> 200 text/javascript; charset=utf-8
+src/terrain.js -> 200 text/javascript; charset=utf-8
+src/plane.js -> 200 text/javascript; charset=utf-8
+src/config.js -> 200 text/javascript; charset=utf-8
+src/input.js -> 200 text/javascript; charset=utf-8
+style.css -> 200 text/css; charset=utf-8
+--- index title ---
+<title>Sky Parcel — Island Air Mail</title>
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && rm -rf /tmp/sky-chrome2-profile /tmp/sky-shots/*.png && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9224 --user-data-dir=/tmp/sky-chrome2-profile "http://127.0.0.1:8093/?shot=start&seed=1" > /tmp/chrome2.log 2>&1 & echo $! > /tmp/sky-chrome2.pid) && sleep 2.5 && CDP_PORT=9224 BASE_URL=http://127.0.0.1:8093 OUT_DIR=/tmp/sky-shots node /tmp/sky-test.mjs > /tmp/sky-report.json 2> /tmp/sky-test.err; status=$?; kill "$(cat /tmp/sky-chrome2.pid)" 2>/dev/null || true; sleep 0.5; echo "test exit=$status"; cat /tmp/sky-test.err; cat /tmp/sky-report.json; echo; echo "--- shots ---"; ls -la /tmp/sky-shots; file /tmp/sky-shots/*.png 2>/dev/null
+test exit=0
+{
+  "shots": [
+    {
+      "shot": "start",
+      "path": "/tmp/sky-shots/start.png",
+      "sky": {
+        "status": "playing",
+        "shot": "start",
+        "seed": 1,
+        "alt": 2568,
+        "spd": 112,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3540201,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "play",
+      "path": "/tmp/sky-shots/play.png",
+      "sky": {
+        "status": "playing",
+        "shot": "play",
+        "seed": 1,
+        "alt": 2460,
+        "spd": 148,
+        "hdg": 92,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3552688,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "end",
+      "path": "/tmp/sky-shots/end.png",
+      "sky": {
+        "status": "playing",
+        "shot": "end",
+        "seed": 1,
+        "alt": 3092,
+        "spd": 176,
+        "hdg": 67,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": false
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3533548,
+        "lit": 9502,
+        "total": 9502
+      }
+    }
+  ],
+  "controls": {
+    "before": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2400,
+      "spd": 138,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterThrottle": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2753,
+      "spd": 199,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterStall": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 927,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    }
+  },
+  "shotsModeErrors": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "requests": [
+    "http://127.0.0.1:8093/?shot=start&seed=1",
+    "http://127.0.0.1:8093/style.css",
+    "http://127.0.0.1:8093/src/main.js",
+    "http://127.0.0.1:8093/src/config.js",
+    "http://127.0.0.1:8093/src/input.js",
+    "http://127.0.0.1:8093/src/terrain.js",
+    "http://127.0.0.1:8093/src/plane.js",
+    "http://127.0.0.1:8093/?shot=play&seed=1",
+    "http://127.0.0.1:8093/?shot=end&seed=1",
+    "http://127.0.0.1:8093/?seed=1"
+  ],
+  "exceptions": [],
+  "consoleErrors": [],
+  "logErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
+
+--- shots ---
+total 764
+drwxrwxr-x 2 user user   4096 Nov 26 05:00 .
+drwxrwxrwt 1 root root  12288 Nov 26 05:00 ..
+-rw-rw-r-- 1 user user 242498 Nov 26 05:00 end.png
+-rw-rw-r-- 1 user user 254894 Nov 26 05:00 play.png
+-rw-rw-r-- 1 user user 259100 Nov 26 05:00 start.png
+[0m
+[0m→ [0mRead /tmp/sky-shots/start.png
+[0m→ [0mRead /tmp/sky-shots/play.png
+[0m→ [0mRead /tmp/sky-shots/end.png
+[0m
+[0m← [0mEdit game/src/terrain.js
+Index: /home/user/workspace/flight-game-20261126/game/src/terrain.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/terrain.js
++++ /home/user/workspace/flight-game-20261126/game/src/terrain.js
+@@ -11,17 +11,17 @@
+ function clamp(value, min, max) {
+   return value < min ? min : value > max ? max : value;
+ }
+ 
+-function makeHumps(random) {
++function makeHumps(random, primaryOffset, primaryWidth) {
+   const count = 2 + Math.floor(random() * 2);
+   const humps = [];
+   for (let index = 0; index < count; index += 1) {
+     const primary = index === 0;
+     humps.push({
+-      offset: primary ? (random() * 2 - 1) * 0.05 : (random() * 2 - 1) * 0.44,
+-      width: primary ? 0.78 + random() * 0.16 : 0.28 + random() * 0.3,
+-      height: primary ? 0.88 + random() * 0.12 : 0.28 + random() * 0.34,
++      offset: primary ? primaryOffset : (random() * 2 - 1) * 0.46,
++      width: primary ? primaryWidth : 0.18 + random() * 0.16,
++      height: primary ? 0.94 + random() * 0.06 : 0.3 + random() * 0.3,
+       lean: (random() * 2 - 1) * 0.1,
+       tone: random(),
+     });
+   }
+@@ -31,36 +31,39 @@
+ 
+ function makeIsland(random, x, z, options = {}) {
+   const radius = options.radius ?? 45 + random() * 145;
+   const peak = options.peak ?? 12 + random() * 64;
++  const peakX = options.peakX ?? x + (random() * 2 - 1) * radius * 0.22;
++  const peakZ = options.peakZ ?? z + (random() * 2 - 1) * radius * 0.22;
++  const peakRadius = options.peakRadius ?? radius * (0.38 + random() * 0.26);
+   return {
+     x,
+     z,
+     radius,
+     peak,
+-    peakX: x + (random() * 2 - 1) * radius * 0.22,
+-    peakZ: z + (random() * 2 - 1) * radius * 0.22,
+-    peakRadius: radius * (0.38 + random() * 0.26),
++    peakX,
++    peakZ,
++    peakRadius,
+     tone: random(),
+     green: random(),
+     phase: random() * TAU,
+     palms: random() < 0.55 ? 1 + Math.floor(random() * 3) : 0,
+-    humps: makeHumps(random),
++    humps: makeHumps(random, (peakX - x) / radius, (peakRadius / radius) * 0.7),
+     runway: null,
+   };
+ }
+ 
+ function makeMainIsland(random) {
+   const x = WORLD.mainIslandMinX + random() * (WORLD.mainIslandMaxX - WORLD.mainIslandMinX);
+   const z = (random() * 2 - 1) * 260;
+   const radius = 235 + random() * 55;
+-  const peak = 62 + random() * 26;
+-  const island = makeIsland(random, x, z, { radius, peak });
++  const peak = 68 + random() * 30;
++  const peakX = x + radius * 0.32;
++  const peakZ = z + (random() * 2 - 1) * radius * 0.16;
++  const peakRadius = radius * 0.62;
++  const island = makeIsland(random, x, z, { radius, peak, peakX, peakZ, peakRadius });
+   island.isMain = true;
+   island.palms = 5 + Math.floor(random() * 4);
+-  island.peakX = x + radius * 0.32;
+-  island.peakZ = z + (random() * 2 - 1) * radius * 0.16;
+-  island.peakRadius = radius * 0.62;
+   island.runway = {
+     x: x - radius * 0.4,
+     z,
+     length: WORLD.runwayLength,
+
+[0m
+[0m← [0mEdit game/src/main.js
+Index: /home/user/workspace/flight-game-20261126/game/src/main.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/main.js
++++ /home/user/workspace/flight-game-20261126/game/src/main.js
+@@ -61,16 +61,16 @@
+     placePlane(main.x - 1050, main.z, 90, 46, 112);
+     prewarm(1.2);
+     plane.speed = 112;
+   } else if (shotName === 'play') {
+-    placePlane(main.x - 720, main.z - 40, 92, 40, 148);
++    placePlane(main.x - 720, main.z, 90, 40, 148);
+     prewarm(1.0);
+     plane.speed = 148;
+   } else {
+     const scenic = terrain.scenicIsland;
+     const startX = scenic.x - 760;
+     const startZ = scenic.z - 320;
+-    placePlane(startX, startZ, headingTo(startX, startZ, scenic.x, scenic.z), Math.max(46, scenic.peak * 0.55), 176);
++    placePlane(startX, startZ, headingTo(startX, startZ, scenic.x, scenic.z), Math.max(34, scenic.peak * 0.42), 176);
+     prewarm(1.4);
+     plane.speed = 176;
+   }
+ }
+
+[0m
+[0m← [0mEdit game/index.html
+Index: /home/user/workspace/flight-game-20261126/game/index.html
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/index.html
++++ /home/user/workspace/flight-game-20261126/game/index.html
+@@ -3,8 +3,9 @@
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Sky Parcel — Island Air Mail</title>
++<link rel="icon" href="data:,">
+ <link rel="stylesheet" href="./style.css">
+ </head>
+ <body>
+ <canvas id="game" width="1280" height="720" aria-label="Sky Parcel: fly the island air mail route over a warm sea. Use W or the up arrow for more throttle, S or the down arrow for less, and A and D or the left and right arrows to turn."></canvas>
+
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --check game/src/main.js && node --check game/src/terrain.js && node --check game/src/plane.js && node --check game/src/config.js && node --check game/src/input.js && echo ALL_SYNTAX_OK && rm -rf /tmp/sky-chrome3-profile /tmp/sky-shots/*.png && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9225 --user-data-dir=/tmp/sky-chrome3-profile "http://127.0.0.1:8093/?shot=start&seed=1" > /tmp/chrome3.log 2>&1 & echo $! > /tmp/sky-chrome3.pid) && sleep 2.5 && CDP_PORT=9225 BASE_URL=http://127.0.0.1:8093 OUT_DIR=/tmp/sky-shots node /tmp/sky-test.mjs > /tmp/sky-report2.json 2> /tmp/sky-test2.err; status=$?; kill "$(cat /tmp/sky-chrome3.pid)" 2>/dev/null || true; sleep 0.5; echo "test exit=$status"; cat /tmp/sky-test2.err; cat /tmp/sky-report2.json; echo; file /tmp/sky-shots/*.png
+ALL_SYNTAX_OK
+test exit=0
+{
+  "shots": [
+    {
+      "shot": "start",
+      "path": "/tmp/sky-shots/start.png",
+      "sky": {
+        "status": "playing",
+        "shot": "start",
+        "seed": 1,
+        "alt": 2568,
+        "spd": 112,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3541667,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "play",
+      "path": "/tmp/sky-shots/play.png",
+      "sky": {
+        "status": "playing",
+        "shot": "play",
+        "seed": 1,
+        "alt": 2460,
+        "spd": 148,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3579130,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "end",
+      "path": "/tmp/sky-shots/end.png",
+      "sky": {
+        "status": "playing",
+        "shot": "end",
+        "seed": 1,
+        "alt": 2372,
+        "spd": 176,
+        "hdg": 67,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": false
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3523293,
+        "lit": 9502,
+        "total": 9502
+      }
+    }
+  ],
+  "controls": {
+    "before": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2400,
+      "spd": 138,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterThrottle": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2753,
+      "spd": 199,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterStall": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 927,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    }
+  },
+  "shotsModeErrors": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": []
+  },
+  "requests": [
+    "http://127.0.0.1:8093/?shot=start&seed=1",
+    "http://127.0.0.1:8093/style.css",
+    "http://127.0.0.1:8093/src/main.js",
+    "http://127.0.0.1:8093/src/config.js",
+    "http://127.0.0.1:8093/src/input.js",
+    "http://127.0.0.1:8093/src/terrain.js",
+    "http://127.0.0.1:8093/src/plane.js",
+    "http://127.0.0.1:8093/?shot=play&seed=1",
+    "http://127.0.0.1:8093/?shot=end&seed=1",
+    "http://127.0.0.1:8093/?seed=1"
+  ],
+  "exceptions": [],
+  "consoleErrors": [],
+  "logErrors": []
+}
+
+/bin/bash: line 1: file: command not found
+[0m
+[0m→ [0mRead /tmp/sky-shots/start.png
+[0m→ [0mRead /tmp/sky-shots/play.png
+[0m→ [0mRead /tmp/sky-shots/end.png
+[0m
+[0m← [0mWrite /tmp/sky-damage.mjs
+Wrote file successfully.
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && rm -rf /tmp/sky-chrome4-profile && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9226 --user-data-dir=/tmp/sky-chrome4-profile "http://127.0.0.1:8093/?seed=1" > /tmp/chrome4.log 2>&1 & echo $! > /tmp/sky-chrome4.pid) && sleep 2.5 && CDP_PORT=9226 BASE_URL=http://127.0.0.1:8093 node /tmp/sky-damage.mjs > /tmp/sky-damage.json 2> /tmp/sky-damage.err; status=$?; kill "$(cat /tmp/sky-chrome4.pid)" 2>/dev/null || true; sleep 0.5; echo "damage test exit=$status"; cat /tmp/sky-damage.err; cat /tmp/sky-damage.json
+damage test exit=0
+{
+  "samples": [
+    {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2400,
+      "spd": 138,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2285,
+      "spd": 99,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    },
+    {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 1521,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    },
+    {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 465,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    },
+    {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 127,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 51,
+      "stall": true,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    },
+    {
+      "status": "crashed",
+      "shot": "play",
+      "seed": 1,
+      "alt": 96,
+      "spd": 0,
+      "hdg": 90,
+      "damage": 100,
+      "stall": false,
+      "runwayAhead": true
+    }
+  ],
+  "afterRestart": {
+    "status": "playing",
+    "shot": "play",
+    "seed": 1,
+    "alt": 2400,
+    "spd": 138,
+    "hdg": 90,
+    "damage": 0,
+    "stall": false,
+    "runwayAhead": true
+  },
+  "exceptions": []
+}
+[0m
+[0m← [0mWrite /tmp/sky-seed.mjs
+Wrote file successfully.
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && mkdir -p /tmp/sky-seed && rm -rf /tmp/sky-chrome5-profile /tmp/sky-seed/*.png && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9227 --user-data-dir=/tmp/sky-chrome5-profile "http://127.0.0.1:8093/?shot=start&seed=1" > /tmp/chrome5.log 2>&1 & echo $! > /tmp/sky-chrome5.pid) && sleep 2.5 && CDP_PORT=9227 BASE_URL=http://127.0.0.1:8093 OUT_DIR=/tmp/sky-seed node /tmp/sky-seed.mjs > /tmp/sky-seed.json 2> /tmp/sky-seed.err; status=$?; kill "$(cat /tmp/sky-chrome5.pid)" 2>/dev/null || true; sleep 0.5; echo "seed test exit=$status"; cat /tmp/sky-seed.err; cat /tmp/sky-seed.json; echo "--- hashes ---"; sha256sum /tmp/sky-seed/*.png
+seed test exit=0
+[
+  {
+    "label": "seed1-a",
+    "sky": {
+      "status": "playing",
+      "shot": "start",
+      "seed": 1,
+      "alt": 2568,
+      "spd": 112,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    }
+  },
+  {
+    "label": "seed1-b",
+    "sky": {
+      "status": "playing",
+      "shot": "start",
+      "seed": 1,
+      "alt": 2568,
+      "spd": 112,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    }
+  },
+  {
+    "label": "seed2",
+    "sky": {
+      "status": "playing",
+      "shot": "start",
+      "seed": 2,
+      "alt": 2568,
+      "spd": 112,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    }
+  }
+]
+--- hashes ---
+3bc0e3f461a419134c0020880ffd07d4b8ff0f32ccce83c8b09317d510428907  /tmp/sky-seed/seed1-a.png
+3bc0e3f461a419134c0020880ffd07d4b8ff0f32ccce83c8b09317d510428907  /tmp/sky-seed/seed1-b.png
+22937baa7f36b09367383b1791d6311a64a099d2e75678d8b8735ebeb52fddfc  /tmp/sky-seed/seed2.png
+[0m
+[0m→ [0mRead /tmp/sky-seed/seed2.png
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && echo "=== git status ===" && git status --short && echo "=== diff stat ===" && git diff --stat && echo "=== forbidden random/network patterns in game/ ===" && (grep -RInE 'Math\.random|https?://|fetch\(|XMLHttpRequest|new Image|WebSocket|document\.cookie|new Function|eval\(' game/ || echo 'none found') && echo "=== js syntax ===" && for f in game/src/*.js; do node --check "$f" && echo "OK $f"; done && echo "=== game files ===" && find game -type f -printf '%p %s bytes\n' | sort
+=== git status ===
+ M game/index.html
+ M game/src/config.js
+ M game/src/input.js
+ M game/src/main.js
+?? game/src/plane.js
+?? game/src/terrain.js
+=== diff stat ===
+ game/index.html    |   1 +
+ game/src/config.js |  38 ++-
+ game/src/input.js  |  22 +-
+ game/src/main.js   | 694 ++++++++++++-----------------------------------------
+ 4 files changed, 211 insertions(+), 544 deletions(-)
+=== forbidden random/network patterns in game/ ===
+none found
+=== js syntax ===
+OK game/src/config.js
+OK game/src/input.js
+OK game/src/main.js
+OK game/src/plane.js
+OK game/src/terrain.js
+=== game files ===
+game/index.html 636 bytes
+game/src/config.js 2171 bytes
+game/src/input.js 1311 bytes
+game/src/main.js 10962 bytes
+game/src/plane.js 10783 bytes
+game/src/terrain.js 22072 bytes
+game/style.css 351 bytes
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && kill "$(cat /tmp/sky-serve3.pid)" 2>/dev/null || true; sleep 0.4; (curl -sS --max-time 1 http://127.0.0.1:8093/ >/dev/null 2>&1 && echo 'port still serving' || echo 'port 8093 closed'); pgrep -af 'node serve\.ts|chrome.*sky-chrome' || echo 'no leftover serve/chrome test processes'
+port 8093 closed
+17248 opencode run -m opencode/deepseek-v4.1-flash-free --auto --dir /home/user/workspace/flight-game-20261126 Kamu adalah game maker. Repo game ada di /home/user/workspace/flight-game-20261126. Sesi 1 sudah selesai dan ter-commit: kerangka SKY PARCEL sudah ada di game/ (index.html, style.css, src/config.js, src/input.js, src/main.js, chase view pseudo-3D, HUD ALT/SPD/HDG, hook window.__sky dan window.__shotReady, random ber-seed). Baca dulu file-file itu sebelum mengubah apa pun, dan JANGAN ubah LICENSE, .makefun, main.ts, serve.ts, shots.json, vendor/ (vendor/makefun-game.ts jangan disentuh).  SESI 2 - TERRAIN + PESAWAT: 1. Buat game/src/terrain.js: dunia pulau tropis yang konsisten dan mudah dikenali - beberapa pulau dengan pantai pasir krem dan gunung coklat-hijau, awan putih, laut dengan ombak, serta runway di pulau utama dengan proyeksi jarak (runway makin besar saat pesawat mendekat). Semua posisi dari seed di config.js supaya dunia sama setiap seed sama. 2. Buat game/src/plane.js: fisika pesawat - kecepatan dari throttle, ketinggian naik/turun, heading berubah saat belok, pesawat miring (bank) saat belok, stall (kehilangan ketinggian) saat throttle terlalu rendah, dan damage saat menabrak tanah, gunung, atau laut. 3. Integrasikan ke main.js: gambar terrain dan pesawat dari modul baru, HUD ALT/SPD/HDG tetap jalan dan rapi, pesawat tetap terlihat di tengah bawah layar, warna tetap palet hangat (oranye, krem, coklat) dipadukan biru laut/langit. Semua teks UI bahasa Inggris, tidak ada teks terpotong atau tumpang tindih, tanpa network request, font sistem saja. 4. Setelah menulis file, periksa sintaks tiap file JS dengan node --check, jalankan node serve.ts sebentar dan curl halaman utama, lalu uji dengan headless Chrome 1280x720 bahwa game tampil dan berjalan. Laporkan ringkasan: file yang dibuat/diubah dan hasil pengecekan.
+19143 /bin/bash -c cd /home/user/workspace/flight-game-20261126 && kill "$(cat /tmp/sky-serve3.pid)" 2>/dev/null || true; sleep 0.4; (curl -sS --max-time 1 http://127.0.0.1:8093/ >/dev/null 2>&1 && echo 'port still serving' || echo 'port 8093 closed'); pgrep -af 'node serve\.ts|chrome.*sky-chrome' || echo 'no leftover serve/chrome test processes'
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --input-type=module -e "
+import { createTerrain } from './game/src/terrain.js';
+import { createPlane, updatePlane } from './game/src/plane.js';
+const t1 = createTerrain(1);
+const t2 = createTerrain(1);
+const t3 = createTerrain(2);
+console.log('same seed main x/z:', t1.mainIsland.x === t2.mainIsland.x && t1.mainIsland.z === t2.mainIsland.z);
+console.log('different seed differs:', t1.mainIsland.x !== t3.mainIsland.x || t1.mainIsland.z !== t3.mainIsland.z);
+console.log('islands/clouds:', t1.islands.length, t1.clouds.length);
+console.log('mountain height:', t1.heightAt(t1.mainIsland.peakX, t1.mainIsland.peakZ).toFixed(2));
+console.log('sea height:', t1.heightAt(0, 0));
+console.log('runway on runway:', t1.isOnRunway(t1.mainIsland.runway.x, t1.mainIsland.runway.z));
+const noInput = { throttle: () => 0, turn: () => 0 };
+const up = { throttle: () => 1, turn: () => 0 };
+const right = { throttle: () => 0, turn: () => 1 };
+const p = createPlane(t1, { x: t1.mainIsland.x - 1200, z: t1.mainIsland.z, heading: 90, altitude: 45, speed: 138 });
+for (let i = 0; i < 60; i++) updatePlane(p, 1 / 60, noInput, t1);
+console.log('level minute alt/spd:', p.altitude.toFixed(2), p.speed.toFixed(1));
+for (let i = 0; i < 60; i++) updatePlane(p, 1 / 60, up, t1);
+console.log('throttle minute alt/spd:', p.altitude.toFixed(2), p.speed.toFixed(1));
+for (let i = 0; i < 60; i++) updatePlane(p, 1 / 60, right, t1);
+console.log('turn minute hdg/bank:', p.heading.toFixed(1), p.bank.toFixed(1));
+const lander = createPlane(t1, { x: t1.mainIsland.runway.x, z: t1.mainIsland.runway.z, heading: 90, altitude: 2.2, speed: 120 });
+lander.verticalSpeed = -2;
+updatePlane(lander, 1 / 60, noInput, t1);
+console.log('landing status:', lander.status, 'alt:', lander.altitude.toFixed(2));
+const crasher = createPlane(t1, { x: 0, z: 0, heading: 90, altitude: 1.0, speed: 150 });
+crasher.verticalSpeed = -8;
+updatePlane(crasher, 1 / 60, noInput, t1);
+console.log('sea impact damage:', crasher.damage.toFixed(1), 'status:', crasher.status);
+"
+same seed main x/z: true
+different seed differs: true
+islands/clouds: 140 26
+mountain height: 84.04
+sea height: 0
+runway on runway: true
+level minute alt/spd: 45.00 138.0
+throttle minute alt/spd: 46.82 176.0
+turn minute hdg/bank: 126.4 21.9
+landing status: landed alt: 2.10
+sea impact damage: 37.9 status: damaged
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --input-type=module -e "
+import { createTerrain } from './game/src/terrain.js';
+import { createPlane, updatePlane } from './game/src/plane.js';
+const terrain = createTerrain(1);
+const noInput = { throttle: () => 0, turn: () => 0 };
+const island = terrain.mainIsland;
+const mountain = createPlane(terrain, { x: island.peakX, z: island.peakZ, heading: 90, altitude: island.peak - 5, speed: 140 });
+mountain.verticalSpeed = -6;
+updatePlane(mountain, 1 / 60, noInput, terrain);
+console.log('mountain impact damage/status:', mountain.damage.toFixed(1), mountain.status);
+const land = createPlane(terrain, { x: island.x + island.radius * 0.1, z: island.z, heading: 90, altitude: 1.5, speed: 140 });
+land.verticalSpeed = -5;
+updatePlane(land, 1 / 60, noInput, terrain);
+console.log('island ground damage/status:', land.damage.toFixed(1), land.status);
+"
+mountain impact damage/status: 32.5 damaged
+island ground damage/status: 30.5 damaged
+[0m
+[0m← [0mEdit game/src/main.js
+Index: /home/user/workspace/flight-game-20261126/game/src/main.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/main.js
++++ /home/user/workspace/flight-game-20261126/game/src/main.js
+@@ -219,12 +219,12 @@
+ const statusText = plane.stall
+   ? 'STALL'
+   : plane.status === 'landed'
+     ? 'LANDED'
+-    : plane.damage > 60
++    : plane.damage > 0
+       ? 'DAMAGED'
+       : 'CLEAR';
+-const statusColor = plane.stall ? PALETTE.warning : plane.damage > 60 ? PALETTE.danger : PALETTE.gold;
++const statusColor = plane.stall ? PALETTE.warning : plane.damage > 0 ? PALETTE.danger : PALETTE.gold;
+ label(statusText, 1110, 681, 12, statusColor, 'left', '700');
+ 
+ if (plane.stall || plane.flash > 0 || plane.touchdown > 0) {
+   let text = 'TOUCHDOWN - RUNWAY 09';
+
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && node --check game/src/main.js && echo MAIN_OK && (node serve.ts --port 8094 > /tmp/sky-serve4.log 2>&1 & echo $! > /tmp/sky-serve4.pid) && sleep 0.8 && mkdir -p /tmp/sky-final && rm -rf /tmp/sky-chrome6-profile /tmp/sky-final/*.png && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9228 --user-data-dir=/tmp/sky-chrome6-profile "http://127.0.0.1:8094/?shot=play&seed=1" > /tmp/chrome6.log 2>&1 & echo $! > /tmp/sky-chrome6.pid) && sleep 2.5 && CDP_PORT=9228 BASE_URL=http://127.0.0.1:8094 OUT_DIR=/tmp/sky-final SHOTS=start,play,end node /tmp/sky-test.mjs > /tmp/sky-final-report.json 2> /tmp/sky-final.err; status=$?; kill "$(cat /tmp/sky-chrome6.pid)" 2>/dev/null || true; kill "$(cat /tmp/sky-serve4.pid)" 2>/dev/null || true; sleep 0.5; echo "final test exit=$status"; cat /tmp/sky-final.err; node -e "const r=require('/tmp/sky-final-report.json'); console.log(JSON.stringify({shots:r.shots.map(s=>({shot:s.shot,sky:s.sky,stats:s.stats})),controls:r.controls,exceptions:r.exceptions,consoleErrors:r.consoleErrors,logErrors:r.logErrors,requests:r.requests},null,2))"; echo '--- port check ---'; (curl -sS --max-time 1 http://127.0.0.1:8094/ >/dev/null 2>&1 && echo 'port still serving' || echo 'port 8094 closed')
+MAIN_OK
+final test exit=0
+{
+  "shots": [
+    {
+      "shot": "start",
+      "sky": {
+        "status": "playing",
+        "shot": "start",
+        "seed": 1,
+        "alt": 2568,
+        "spd": 112,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3541667,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "play",
+      "sky": {
+        "status": "playing",
+        "shot": "play",
+        "seed": 1,
+        "alt": 2460,
+        "spd": 148,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3579130,
+        "lit": 9502,
+        "total": 9502
+      }
+    },
+    {
+      "shot": "end",
+      "sky": {
+        "status": "playing",
+        "shot": "end",
+        "seed": 1,
+        "alt": 2372,
+        "spd": 176,
+        "hdg": 67,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": false
+      },
+      "stats": {
+        "width": 1280,
+        "height": 720,
+        "sum": 3523293,
+        "lit": 9502,
+        "total": 9502
+      }
+    }
+  ],
+  "controls": {
+    "before": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2400,
+      "spd": 138,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterThrottle": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2753,
+      "spd": 199,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterStall": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 957,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    }
+  },
+  "exceptions": [],
+  "consoleErrors": [],
+  "logErrors": [],
+  "requests": [
+    "http://127.0.0.1:8094/?shot=start&seed=1",
+    "http://127.0.0.1:8094/style.css",
+    "http://127.0.0.1:8094/src/main.js",
+    "http://127.0.0.1:8094/src/config.js",
+    "http://127.0.0.1:8094/src/input.js",
+    "http://127.0.0.1:8094/src/terrain.js",
+    "http://127.0.0.1:8094/src/plane.js",
+    "http://127.0.0.1:8094/?shot=play&seed=1",
+    "http://127.0.0.1:8094/?shot=end&seed=1",
+    "http://127.0.0.1:8094/?seed=1"
+  ]
+}
+--- port check ---
+port 8094 closed
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && for key in altFeet altBobFeet cloudAltitude cloudDepth recycleDepth; do echo "-- $key --"; grep -RIn "$key" game/src || true; done
+-- altFeet --
+game/src/config.js:11:  altFeet: 2400,
+-- altBobFeet --
+game/src/config.js:12:  altBobFeet: 28,
+-- cloudAltitude --
+game/src/config.js:34:  cloudAltitude: 260,
+-- cloudDepth --
+game/src/config.js:35:  cloudDepth: 3600,
+-- recycleDepth --
+game/src/config.js:36:  recycleDepth: 2400,
+[0m
+[0m← [0mEdit game/src/config.js
+Index: /home/user/workspace/flight-game-20261126/game/src/config.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/config.js
++++ /home/user/workspace/flight-game-20261126/game/src/config.js
+@@ -7,10 +7,8 @@
+ maxSpeed: 210,
+ cruiseSpeed: 138,
+ throttleRate: 38,
+ turnRate: 40,
+-altFeet: 2400,
+-altBobFeet: 28,
+ startHeading: 90,
+ worldPerKnot: 1.15,
+ startAltitude: 40,
+ maxAltitude: 150,
+
+[0m
+[0m← [0mEdit game/src/config.js
+Index: /home/user/workspace/flight-game-20261126/game/src/config.js
+===================================================================
+--- /home/user/workspace/flight-game-20261126/game/src/config.js
++++ /home/user/workspace/flight-game-20261126/game/src/config.js
+@@ -28,11 +28,8 @@
+ cameraHeight: 30,
+ focal: 900,
+ islandCount: 140,
+ cloudCount: 24,
+-cloudAltitude: 260,
+-cloudDepth: 3600,
+-recycleDepth: 2400,
+ worldStartX: -3000,
+ worldEndX: 28000,
+ worldHalfZ: 7200,
+ mainIslandMinX: 1600,
+
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && for f in game/src/*.js; do node --check "$f" && echo "OK $f"; done && node --input-type=module -e "
+import { createTerrain } from './game/src/terrain.js';
+import { createPlane, updatePlane } from './game/src/plane.js';
+const t = createTerrain(1);
+const p = createPlane(t, { x: 0, z: 0, heading: 90, altitude: 40, speed: 138 });
+for (let i=0;i<60;i++) updatePlane(p, 1/60, { throttle: () => 0, turn: () => 0 }, t);
+console.log('runtime smoke:', t.islands.length, t.clouds.length, p.altitude.toFixed(1), p.speed.toFixed(1), p.status);
+"
+OK game/src/config.js
+OK game/src/input.js
+OK game/src/main.js
+OK game/src/plane.js
+OK game/src/terrain.js
+runtime smoke: 140 26 40.0 138.0 flying
+[0m
+[0m$ [0mcd /home/user/workspace/flight-game-20261126 && (node serve.ts --port 8095 > /tmp/sky-serve5.log 2>&1 & echo $! > /tmp/sky-serve5.pid) && sleep 0.8 && mkdir -p /tmp/sky-last && rm -rf /tmp/sky-chrome7-profile /tmp/sky-last/*.png && (google-chrome --headless=new --disable-gpu --no-sandbox --hide-scrollbars --window-size=1280,720 --remote-debugging-port=9229 --user-data-dir=/tmp/sky-chrome7-profile "http://127.0.0.1:8095/?shot=play&seed=1" > /tmp/chrome7.log 2>&1 & echo $! > /tmp/sky-chrome7.pid) && sleep 2.5 && CDP_PORT=9229 BASE_URL=http://127.0.0.1:8095 OUT_DIR=/tmp/sky-last SHOTS=play node /tmp/sky-test.mjs > /tmp/sky-last-report.json 2> /tmp/sky-last.err; status=$?; kill "$(cat /tmp/sky-chrome7.pid)" 2>/dev/null || true; kill "$(cat /tmp/sky-serve5.pid)" 2>/dev/null || true; sleep 0.5; echo "last test exit=$status"; cat /tmp/sky-last.err; node -e "const r=require('/tmp/sky-last-report.json'); console.log(JSON.stringify({shots:r.shots.map(s=>({shot:s.shot,sky:s.sky})),controls:r.controls,exceptions:r.exceptions,consoleErrors:r.consoleErrors,logErrors:r.logErrors},null,2))"; (curl -sS --max-time 1 http://127.0.0.1:8095/ >/dev/null 2>&1 && echo 'port still serving' || echo 'port 8095 closed')
+last test exit=0
+{
+  "shots": [
+    {
+      "shot": "play",
+      "sky": {
+        "status": "playing",
+        "shot": "play",
+        "seed": 1,
+        "alt": 2460,
+        "spd": 148,
+        "hdg": 90,
+        "damage": 0,
+        "stall": false,
+        "runwayAhead": true
+      }
+    }
+  ],
+  "controls": {
+    "before": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2400,
+      "spd": 138,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterThrottle": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 2753,
+      "spd": 199,
+      "hdg": 90,
+      "damage": 0,
+      "stall": false,
+      "runwayAhead": true
+    },
+    "afterStall": {
+      "status": "playing",
+      "shot": "play",
+      "seed": 1,
+      "alt": 957,
+      "spd": 85,
+      "hdg": 90,
+      "damage": 0,
+      "stall": true,
+      "runwayAhead": true
+    }
+  },
+  "exceptions": [],
+  "consoleErrors": [],
+  "logErrors": []
+}
+port 8095 closed
+[0m
+[0m# [0mTodos
+[✓] Read session 1 files and constraints
+[✓] Extend config.js with terrain/plane tuning and palette
+[✓] Add restart key to input.js
+[✓] Create terrain.js with seeded islands, sea, clouds, runway
+[✓] Create plane.js with physics, stall, damage, rendering
+[✓] Integrate terrain/plane into main.js and polish HUD
+[✓] Run node --check on all JS files
+[✓] Serve and curl main page
+[✓] Headless Chrome 1280x720 runtime + visual test
+[0m
+Sesi 2 selesai.
+
+**File dibuat**
+- `game/src/terrain.js` — dunia kepulauan ber-seed: 140 pulau, pantai krem, gunung coklat-hijau, 26 awan, laut berombak, runway perspektif di pulau utama.
+- `game/src/plane.js` — fisika pesawat: throttle, climb/descend, heading, bank, stall, damage, landing di runway, restart, plus render pesawat.
+
+**File diubah**
+- `game/src/main.js` — integrasi terrain/pesawat, HUD ALT/SPD/HDG, panel damage/status, warning stall/impact, overlay crash, hook `window.__sky` + `window.__shotReady` tetap ada.
+- `game/src/config.js` — tuning terrain/pesawat dan palet tambahan.
+- `game/src/input.js` — tambah restart `R`.
+- `game/index.html` — favicon `data:` agar tidak ada request tambahan.
+
+`LICENSE`, `.makefun`, `main.ts`, `serve.ts`, `shots.json`, `vendor/`, dan `style.css` tidak diubah.
+
+**Hasil pengecekan**
+- `node --check` untuk kelima file JS: OK.
+- `node serve.ts --port 8095` + `curl`: halaman utama 200 `text/html`, semua modul JS/CSS 200; server sudah dimatikan.
+- Headless Chrome 1280x720: shot `start`, `play`, `end` tampil, `__shotReady=true`, tanpa exception/console error/404, hanya request file lokal.
+- Kontrol: `W` menaikkan 138→199 kt dan 2.400→2.753 ft; `S` menurunkan ke 85 kt, stall aktif, ketinggian turun; tabrakan laut memberi damage 51 lalu crash 100; `R` mengembalikan ke 2.400 ft/138 kt/damage 0.
+- Seed konsisten: seed 1 dua kali menghasilkan screenshot identik (hash sama); seed 2 berbeda.
+- Uji fisika Node: 140 pulau, 26 awan, tabrakan gunung/tanah/laut menghasilkan damage, landing di runway menghasilkan status `landed`.
+- Tidak ada `Math.random`, `fetch`, URL eksternal, atau network request di `game/`.

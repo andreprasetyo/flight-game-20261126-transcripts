@@ -1,0 +1,112 @@
+{
+  "info": {
+    "id": "ses_de97e2f17ffeAK7ZemfOw0fVkw",
+    "slug": "gentle-cactus",
+    "projectID": "f29d8ea7e87bb35daf41a65605a717e1b70aa111",
+    "directory": "/home/user/workspace/flight-game-20261126",
+    "path": "",
+    "title": "New session - 2026-11-26T06:18:56.104Z",
+    "agent": "build",
+    "model": {
+      "id": "deepseek-v4.1-flash-free",
+      "providerID": "opencode",
+      "variant": "default"
+    },
+    "version": "1.19.6",
+    "summary": {
+      "additions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "reasoning": 0,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    "permission": [
+      {
+        "permission": "question",
+        "pattern": "*",
+        "action": "deny"
+      },
+      {
+        "permission": "plan_enter",
+        "pattern": "*",
+        "action": "deny"
+      },
+      {
+        "permission": "plan_exit",
+        "pattern": "*",
+        "action": "deny"
+      }
+    ],
+    "time": {
+      "created": 1795673936104,
+      "updated": 1795673936731
+    }
+  },
+  "messages": [
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1795673936136
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4.1-flash-free"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_21681d108001f4fVLb7rNpc5dP",
+        "sessionID": "ses_de97e2f17ffeAK7ZemfOw0fVkw"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "\"Reply with just the word OK and nothing else.\"",
+          "id": "prt_21681d10d001oHuUfdUdi7OXRI",
+          "sessionID": "ses_de97e2f17ffeAK7ZemfOw0fVkw",
+          "messageID": "msg_21681d108001f4fVLb7rNpc5dP"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_21681d108001f4fVLb7rNpc5dP",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/home/user/workspace/flight-game-20261126",
+          "root": "/home/user/workspace/flight-game-20261126"
+        },
+        "cost": 0,
+        "tokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "modelID": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "time": {
+          "created": 1795673936672
+        },
+        "id": "msg_21681d320001F84HxIhGzweUER",
+        "sessionID": "ses_de97e2f17ffeAK7ZemfOw0fVkw"
+      },
+      "parts": []
+    }
+  ]
+}
